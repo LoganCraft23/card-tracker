@@ -1,5 +1,5 @@
 {
-  "captured": "2026-12-11T06:29:17.781Z",
+  "captured": "2026-12-12T06:27:16.170Z",
   "note": "Every secret rare priced today, before any price-band filtering. This is the fitting sample for scripts/fit.js — age variation comes from sets having different release dates, so one day's snapshot is enough to fit the curve.",
   "cards": [
     {
@@ -7,28 +7,28 @@
       "set": "151",
       "tier": "chase",
       "char": "A",
-      "price": 57.51
+      "price": 57.67
     },
     {
       "id": "sv03.5-167",
       "set": "151",
       "tier": "chase",
       "char": "A",
-      "price": 40.92
+      "price": 39.78
     },
     {
       "id": "sv03.5-168",
       "set": "151",
       "tier": "chase",
       "char": "S",
-      "price": 85.36
+      "price": 86.24
     },
     {
       "id": "sv03.5-169",
       "set": "151",
       "tier": "chase",
       "char": "S",
-      "price": 55.19
+      "price": 50.84
     },
     {
       "id": "sv03.5-170",
@@ -49,14 +49,14 @@
       "set": "151",
       "tier": "chase",
       "char": "B",
-      "price": 16.33
+      "price": 16.6
     },
     {
       "id": "sv03.5-173",
       "set": "151",
       "tier": "chase",
       "char": "S",
-      "price": 52.86
+      "price": 52.75
     },
     {
       "id": "sv03.5-174",
@@ -70,14 +70,14 @@
       "set": "151",
       "tier": "chase",
       "char": "A",
-      "price": 51.3
+      "price": 50.94
     },
     {
       "id": "sv03.5-176",
       "set": "151",
       "tier": "chase",
       "char": "B",
-      "price": 35.33
+      "price": 35.38
     },
     {
       "id": "sv03.5-177",
@@ -91,7 +91,7 @@
       "set": "151",
       "tier": "chase",
       "char": "B",
-      "price": 12.42
+      "price": 12.54
     },
     {
       "id": "sv03.5-179",
@@ -112,7 +112,7 @@
       "set": "151",
       "tier": "chase",
       "char": "A",
-      "price": 36.48
+      "price": 36.53
     },
     {
       "id": "sv03.5-182",
@@ -133,7 +133,7 @@
       "set": "151",
       "tier": "ultra",
       "char": "A",
-      "price": 17.71
+      "price": 17.9
     },
     {
       "id": "sv03.5-185",
@@ -154,42 +154,42 @@
       "set": "151",
       "tier": "ultra",
       "char": "B",
-      "price": 7.66
+      "price": 7.82
     },
     {
       "id": "sv03.5-188",
       "set": "151",
       "tier": "ultra",
       "char": "A",
-      "price": 8.08
+      "price": 7.99
     },
     {
       "id": "sv03.5-189",
       "set": "151",
       "tier": "ultra",
       "char": "B",
-      "price": 6.05
+      "price": 5.99
     },
     {
       "id": "sv03.5-190",
       "set": "151",
       "tier": "ultra",
       "char": "B",
-      "price": 5.87
+      "price": 5.81
     },
     {
       "id": "sv03.5-191",
       "set": "151",
       "tier": "ultra",
       "char": "B",
-      "price": 5.08
+      "price": 5.03
     },
     {
       "id": "sv03.5-192",
       "set": "151",
       "tier": "ultra",
       "char": "A",
-      "price": 9.13
+      "price": 9.3
     },
     {
       "id": "sv03.5-193",
@@ -210,21 +210,21 @@
       "set": "151",
       "tier": "ultra",
       "char": "B",
-      "price": 2.69
+      "price": 2.25
     },
     {
       "id": "sv03.5-196",
       "set": "151",
       "tier": "ultra",
       "char": "B",
-      "price": 7.24
+      "price": 6.95
     },
     {
       "id": "sv03.5-197",
       "set": "151",
       "tier": "ultra",
       "char": "B",
-      "price": 3.35
+      "price": 3.46
     },
     {
       "id": "sv03.5-198",
@@ -252,7 +252,7 @@
       "set": "151",
       "tier": "chase",
       "char": "A",
-      "price": 50.11
+      "price": 49.8
     },
     {
       "id": "sv03.5-202",
@@ -266,7 +266,7 @@
       "set": "151",
       "tier": "chase",
       "char": "B",
-      "price": 13.79
+      "price": 13.43
     },
     {
       "id": "sv03.5-204",
@@ -301,28 +301,28 @@
       "set": "Obsidian Flames",
       "tier": "chase",
       "char": "B",
-      "price": 19.4
+      "price": 19.63
     },
     {
       "id": "sv03-199",
       "set": "Obsidian Flames",
       "tier": "chase",
       "char": "A",
-      "price": 33.29
+      "price": 32.97
     },
     {
       "id": "sv03-200",
       "set": "Obsidian Flames",
       "tier": "chase",
       "char": "B",
-      "price": 3.27
+      "price": 3.34
     },
     {
       "id": "sv03-201",
       "set": "Obsidian Flames",
       "tier": "chase",
       "char": "B",
-      "price": 4.93
+      "price": 4.99
     },
     {
       "id": "sv03-202",
@@ -336,14 +336,14 @@
       "set": "Obsidian Flames",
       "tier": "chase",
       "char": "B",
-      "price": 5.11
+      "price": 4.93
     },
     {
       "id": "sv03-204",
       "set": "Obsidian Flames",
       "tier": "chase",
       "char": "B",
-      "price": 9.47
+      "price": 9.81
     },
     {
       "id": "sv03-205",
@@ -378,14 +378,14 @@
       "set": "Obsidian Flames",
       "tier": "chase",
       "char": "B",
-      "price": 10.72
+      "price": 10.78
     },
     {
       "id": "sv03-210",
       "set": "Obsidian Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 1.62
+      "price": 1.58
     },
     {
       "id": "sv03-211",
@@ -413,28 +413,28 @@
       "set": "Obsidian Flames",
       "tier": "ultra",
       "char": "A",
-      "price": 2.23
+      "price": 2.29
     },
     {
       "id": "sv03-215",
       "set": "Obsidian Flames",
       "tier": "ultra",
       "char": "S",
-      "price": 16.92
+      "price": 17.33
     },
     {
       "id": "sv03-216",
       "set": "Obsidian Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 0.79
+      "price": 0.81
     },
     {
       "id": "sv03-217",
       "set": "Obsidian Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 1.64
+      "price": 1.61
     },
     {
       "id": "sv03-218",
@@ -476,7 +476,7 @@
       "set": "Obsidian Flames",
       "tier": "chase",
       "char": "S",
-      "price": 91.36
+      "price": 90.94
     },
     {
       "id": "sv03-224",
@@ -504,21 +504,21 @@
       "set": "Obsidian Flames",
       "tier": "chase",
       "char": "B",
-      "price": 2.66
+      "price": 2.78
     },
     {
       "id": "sv03-228",
       "set": "Obsidian Flames",
       "tier": "ultra",
       "char": "S",
-      "price": 37.84
+      "price": 37.58
     },
     {
       "id": "sv03-229",
       "set": "Obsidian Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 1.47
+      "price": 1.4
     },
     {
       "id": "sv03-230",
@@ -532,7 +532,7 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 5.48
+      "price": 5.43
     },
     {
       "id": "sv04-184",
@@ -546,7 +546,7 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 5.32
+      "price": 5.23
     },
     {
       "id": "sv04-186",
@@ -560,7 +560,7 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 7.16
+      "price": 7.18
     },
     {
       "id": "sv04-188",
@@ -595,7 +595,7 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 9.27
+      "price": 9.35
     },
     {
       "id": "sv04-193",
@@ -616,35 +616,35 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 9.68
+      "price": 9.65
     },
     {
       "id": "sv04-196",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 24.28
+      "price": 24.4
     },
     {
       "id": "sv04-197",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 8.57
+      "price": 8.52
     },
     {
       "id": "sv04-198",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 11.06
+      "price": 11.07
     },
     {
       "id": "sv04-199",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "A",
-      "price": 85.67
+      "price": 86.42
     },
     {
       "id": "sv04-200",
@@ -658,14 +658,14 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 24.38
+      "price": 23.5
     },
     {
       "id": "sv04-202",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 5.46
+      "price": 5.49
     },
     {
       "id": "sv04-203",
@@ -721,7 +721,7 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 8.3
+      "price": 8.2
     },
     {
       "id": "sv04-211",
@@ -756,7 +756,7 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 7.19
+      "price": 7.17
     },
     {
       "id": "sv04-216",
@@ -777,14 +777,14 @@
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 2.22
+      "price": 2.16
     },
     {
       "id": "sv04-219",
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "S",
-      "price": 7.79
+      "price": 7.82
     },
     {
       "id": "sv04-220",
@@ -805,14 +805,14 @@
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 1.56
+      "price": 1.49
     },
     {
       "id": "sv04-223",
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 2
+      "price": 2.01
     },
     {
       "id": "sv04-224",
@@ -826,7 +826,7 @@
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "A",
-      "price": 2.8
+      "price": 2.82
     },
     {
       "id": "sv04-226",
@@ -840,21 +840,21 @@
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 3.49
+      "price": 4.4
     },
     {
       "id": "sv04-228",
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 1.74
+      "price": 1.73
     },
     {
       "id": "sv04-229",
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "A",
-      "price": 3.38
+      "price": 3.36
     },
     {
       "id": "sv04-230",
@@ -882,7 +882,7 @@
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 20.72
+      "price": 21.59
     },
     {
       "id": "sv04-234",
@@ -896,7 +896,7 @@
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 2.08
+      "price": 1.94
     },
     {
       "id": "sv04-236",
@@ -910,7 +910,7 @@
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 1.24
+      "price": 1.25
     },
     {
       "id": "sv04-238",
@@ -938,21 +938,21 @@
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 2.13
+      "price": 2.12
     },
     {
       "id": "sv04-242",
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 1.15
+      "price": 1.17
     },
     {
       "id": "sv04-243",
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 1.61
+      "price": 1.64
     },
     {
       "id": "sv04-244",
@@ -980,49 +980,49 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 18.49
+      "price": 18.6
     },
     {
       "id": "sv04-248",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 11.59
+      "price": 11.64
     },
     {
       "id": "sv04-249",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "A",
-      "price": 19.58
+      "price": 19.89
     },
     {
       "id": "sv04-250",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 7.81
+      "price": 7.91
     },
     {
       "id": "sv04-251",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "A",
-      "price": 30.37
+      "price": 30.38
     },
     {
       "id": "sv04-252",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 28.47
+      "price": 30.39
     },
     {
       "id": "sv04-253",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 43.83
+      "price": 43.97
     },
     {
       "id": "sv04-254",
@@ -1036,14 +1036,14 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 11.92
+      "price": 11.96
     },
     {
       "id": "sv04-256",
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 7.48
+      "price": 7.83
     },
     {
       "id": "sv04-257",
@@ -1064,21 +1064,21 @@
       "set": "Paradox Rift",
       "tier": "chase",
       "char": "B",
-      "price": 6.7
+      "price": 6.71
     },
     {
       "id": "sv04-260",
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "S",
-      "price": 14.72
+      "price": 14.79
     },
     {
       "id": "sv04-261",
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "A",
-      "price": 5.45
+      "price": 5.46
     },
     {
       "id": "sv04-262",
@@ -1092,7 +1092,7 @@
       "set": "Paradox Rift",
       "tier": "ultra",
       "char": "B",
-      "price": 2.8
+      "price": 2.72
     },
     {
       "id": "sv04-264",
@@ -1169,14 +1169,14 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.49
+      "price": 2.51
     },
     {
       "id": "sv04.5-100",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.69
+      "price": 2.67
     },
     {
       "id": "sv04.5-101",
@@ -1204,14 +1204,14 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.56
+      "price": 2.57
     },
     {
       "id": "sv04.5-105",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.56
+      "price": 2.51
     },
     {
       "id": "sv04.5-106",
@@ -1225,14 +1225,14 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.26
+      "price": 2.24
     },
     {
       "id": "sv04.5-108",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.05
+      "price": 2.03
     },
     {
       "id": "sv04.5-109",
@@ -1246,7 +1246,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "S",
-      "price": 13.42
+      "price": 13.43
     },
     {
       "id": "sv04.5-111",
@@ -1260,7 +1260,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "A",
-      "price": 14.34
+      "price": 14.51
     },
     {
       "id": "sv04.5-113",
@@ -1274,7 +1274,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 7.58
+      "price": 7.65
     },
     {
       "id": "sv04.5-115",
@@ -1288,7 +1288,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "A",
-      "price": 20.01
+      "price": 20.02
     },
     {
       "id": "sv04.5-117",
@@ -1330,7 +1330,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.89
+      "price": 2.87
     },
     {
       "id": "sv04.5-123",
@@ -1351,7 +1351,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.22
+      "price": 2.18
     },
     {
       "id": "sv04.5-126",
@@ -1365,7 +1365,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 7.42
+      "price": 7.23
     },
     {
       "id": "sv04.5-128",
@@ -1379,14 +1379,14 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 4.07
+      "price": 4.01
     },
     {
       "id": "sv04.5-130",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 4.63
+      "price": 4.65
     },
     {
       "id": "sv04.5-131",
@@ -1400,7 +1400,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 19.28
+      "price": 19.2
     },
     {
       "id": "sv04.5-133",
@@ -1421,14 +1421,14 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 11.62
+      "price": 11.49
     },
     {
       "id": "sv04.5-136",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 6.58
+      "price": 6.5
     },
     {
       "id": "sv04.5-137",
@@ -1456,14 +1456,14 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 4.69
+      "price": 4.53
     },
     {
       "id": "sv04.5-141",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 4.64
+      "price": 4.68
     },
     {
       "id": "sv04.5-142",
@@ -1477,7 +1477,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 5.1
+      "price": 5.07
     },
     {
       "id": "sv04.5-144",
@@ -1491,7 +1491,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.87
+      "price": 2.84
     },
     {
       "id": "sv04.5-146",
@@ -1505,7 +1505,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 5.99
+      "price": 5.89
     },
     {
       "id": "sv04.5-148",
@@ -1519,7 +1519,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 9.03
+      "price": 8.92
     },
     {
       "id": "sv04.5-150",
@@ -1554,21 +1554,21 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "A",
-      "price": 8.16
+      "price": 8.12
     },
     {
       "id": "sv04.5-155",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 5.42
+      "price": 5.45
     },
     {
       "id": "sv04.5-156",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 3.66
+      "price": 3.69
     },
     {
       "id": "sv04.5-157",
@@ -1582,7 +1582,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 6.59
+      "price": 6.52
     },
     {
       "id": "sv04.5-159",
@@ -1596,7 +1596,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "A",
-      "price": 49.82
+      "price": 49.76
     },
     {
       "id": "sv04.5-161",
@@ -1610,7 +1610,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "A",
-      "price": 12.1
+      "price": 12.16
     },
     {
       "id": "sv04.5-163",
@@ -1659,7 +1659,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 5.05
+      "price": 5.01
     },
     {
       "id": "sv04.5-170",
@@ -1694,7 +1694,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "S",
-      "price": 18.74
+      "price": 18.87
     },
     {
       "id": "sv04.5-175",
@@ -1715,28 +1715,28 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.15
+      "price": 2.17
     },
     {
       "id": "sv04.5-178",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 1.96
+      "price": 1.98
     },
     {
       "id": "sv04.5-179",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.19
+      "price": 2.22
     },
     {
       "id": "sv04.5-180",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 12.64
+      "price": 12.56
     },
     {
       "id": "sv04.5-181",
@@ -1750,14 +1750,14 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 4.09
+      "price": 4.08
     },
     {
       "id": "sv04.5-183",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.86
+      "price": 2.88
     },
     {
       "id": "sv04.5-184",
@@ -1771,7 +1771,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 3.41
+      "price": 3.4
     },
     {
       "id": "sv04.5-186",
@@ -1785,7 +1785,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.71
+      "price": 2.74
     },
     {
       "id": "sv04.5-188",
@@ -1799,21 +1799,21 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.29
+      "price": 2.28
     },
     {
       "id": "sv04.5-190",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.3
+      "price": 2.27
     },
     {
       "id": "sv04.5-191",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 10.09
+      "price": 10.26
     },
     {
       "id": "sv04.5-192",
@@ -1848,21 +1848,21 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 7.67
+      "price": 7.55
     },
     {
       "id": "sv04.5-197",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 5.01
+      "price": 4.95
     },
     {
       "id": "sv04.5-198",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 16.98
+      "price": 17.09
     },
     {
       "id": "sv04.5-199",
@@ -1883,7 +1883,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "A",
-      "price": 35.49
+      "price": 35.51
     },
     {
       "id": "sv04.5-202",
@@ -1897,21 +1897,21 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 3.44
+      "price": 3.52
     },
     {
       "id": "sv04.5-204",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 2.99
+      "price": 2.87
     },
     {
       "id": "sv04.5-205",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 3.55
+      "price": 3.29
     },
     {
       "id": "sv04.5-206",
@@ -1925,7 +1925,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 12.63
+      "price": 12.35
     },
     {
       "id": "sv04.5-208",
@@ -1946,7 +1946,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 30.2
+      "price": 30.17
     },
     {
       "id": "sv04.5-211",
@@ -1995,14 +1995,14 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "A",
-      "price": 8.4
+      "price": 8.31
     },
     {
       "id": "sv04.5-218",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 1
+      "price": 0.92
     },
     {
       "id": "sv04.5-219",
@@ -2023,7 +2023,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 1.97
+      "price": 1.86
     },
     {
       "id": "sv04.5-222",
@@ -2044,7 +2044,7 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 1.99
+      "price": 1.91
     },
     {
       "id": "sv04.5-225",
@@ -2065,7 +2065,7 @@
       "set": "Paldean Fates",
       "tier": "ultra",
       "char": "B",
-      "price": 0.58
+      "price": 0.57
     },
     {
       "id": "sv04.5-228",
@@ -2079,7 +2079,7 @@
       "set": "Paldean Fates",
       "tier": "ultra",
       "char": "B",
-      "price": 0.71
+      "price": 0.73
     },
     {
       "id": "sv04.5-230",
@@ -2114,21 +2114,21 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "S",
-      "price": 227.32
+      "price": 228.64
     },
     {
       "id": "sv04.5-235",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 7.74
+      "price": 7.59
     },
     {
       "id": "sv04.5-236",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 18.04
+      "price": 18.03
     },
     {
       "id": "sv04.5-237",
@@ -2142,14 +2142,14 @@
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 5.69
+      "price": 5.75
     },
     {
       "id": "sv04.5-239",
       "set": "Paldean Fates",
       "tier": "chase",
       "char": "B",
-      "price": 12.66
+      "price": 12.73
     },
     {
       "id": "sv04.5-240",
@@ -2163,7 +2163,7 @@
       "set": "Paldean Fates",
       "tier": "ultra",
       "char": "B",
-      "price": 9.77
+      "price": 9.78
     },
     {
       "id": "sv04.5-242",
@@ -2177,7 +2177,7 @@
       "set": "Paldean Fates",
       "tier": "ultra",
       "char": "A",
-      "price": 15.6
+      "price": 15.53
     },
     {
       "id": "sv04.5-244",
@@ -2226,7 +2226,7 @@
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "A",
-      "price": 37.59
+      "price": 37.56
     },
     {
       "id": "sv05-168",
@@ -2275,7 +2275,7 @@
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 9.2
+      "price": 9.18
     },
     {
       "id": "sv05-175",
@@ -2296,14 +2296,14 @@
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "A",
-      "price": 75.67
+      "price": 75.74
     },
     {
       "id": "sv05-178",
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "A",
-      "price": 30.96
+      "price": 31.29
     },
     {
       "id": "sv05-179",
@@ -2317,14 +2317,14 @@
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 26.85
+      "price": 27.09
     },
     {
       "id": "sv05-181",
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 9.56
+      "price": 9.61
     },
     {
       "id": "sv05-182",
@@ -2338,14 +2338,14 @@
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 30.39
+      "price": 30.44
     },
     {
       "id": "sv05-184",
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 23.45
+      "price": 23.71
     },
     {
       "id": "sv05-185",
@@ -2359,14 +2359,14 @@
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 2.01
+      "price": 1.97
     },
     {
       "id": "sv05-187",
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 2.82
+      "price": 2.84
     },
     {
       "id": "sv05-188",
@@ -2380,14 +2380,14 @@
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 1.97
+      "price": 1.93
     },
     {
       "id": "sv05-190",
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 1.52
+      "price": 1.51
     },
     {
       "id": "sv05-191",
@@ -2415,7 +2415,7 @@
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 2.07
+      "price": 2.08
     },
     {
       "id": "sv05-195",
@@ -2436,21 +2436,21 @@
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 2.81
+      "price": 2.8
     },
     {
       "id": "sv05-198",
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 6.28
+      "price": 6.24
     },
     {
       "id": "sv05-199",
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 2.86
+      "price": 2.76
     },
     {
       "id": "sv05-200",
@@ -2464,7 +2464,7 @@
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 2.43
+      "price": 2.41
     },
     {
       "id": "sv05-202",
@@ -2478,21 +2478,21 @@
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 29.09
+      "price": 29.06
     },
     {
       "id": "sv05-204",
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 45.26
+      "price": 45.31
     },
     {
       "id": "sv05-205",
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 36.7
+      "price": 36.93
     },
     {
       "id": "sv05-206",
@@ -2513,21 +2513,21 @@
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 54.36
+      "price": 54.71
     },
     {
       "id": "sv05-209",
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 27.07
+      "price": 27.82
     },
     {
       "id": "sv05-210",
       "set": "Temporal Forces",
       "tier": "chase",
       "char": "B",
-      "price": 16.29
+      "price": 16.28
     },
     {
       "id": "sv05-211",
@@ -2562,35 +2562,35 @@
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 10.24
+      "price": 10.44
     },
     {
       "id": "sv05-216",
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 7.79
+      "price": 7.86
     },
     {
       "id": "sv05-217",
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 7.65
+      "price": 7.62
     },
     {
       "id": "sv05-218",
       "set": "Temporal Forces",
       "tier": "ultra",
       "char": "B",
-      "price": 13.46
+      "price": 13.51
     },
     {
       "id": "sv06-168",
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 11.88
+      "price": 12.14
     },
     {
       "id": "sv06-169",
@@ -2604,7 +2604,7 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 11.14
+      "price": 11.27
     },
     {
       "id": "sv06-171",
@@ -2618,7 +2618,7 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 6.62
+      "price": 6.6
     },
     {
       "id": "sv06-173",
@@ -2632,7 +2632,7 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 7.74
+      "price": 7.81
     },
     {
       "id": "sv06-175",
@@ -2660,14 +2660,14 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 5.1
+      "price": 5.04
     },
     {
       "id": "sv06-179",
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 4.82
+      "price": 4.98
     },
     {
       "id": "sv06-180",
@@ -2681,14 +2681,14 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "A",
-      "price": 25.39
+      "price": 26.11
     },
     {
       "id": "sv06-182",
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 3.82
+      "price": 3.79
     },
     {
       "id": "sv06-183",
@@ -2702,14 +2702,14 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 5.35
+      "price": 5.38
     },
     {
       "id": "sv06-185",
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 15.08
+      "price": 14.98
     },
     {
       "id": "sv06-186",
@@ -2730,7 +2730,7 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "S",
-      "price": 79.2
+      "price": 78.3
     },
     {
       "id": "sv06-189",
@@ -2744,7 +2744,7 @@
       "set": "Twilight Masquerade",
       "tier": "ultra",
       "char": "A",
-      "price": 4.06
+      "price": 4.13
     },
     {
       "id": "sv06-191",
@@ -2758,7 +2758,7 @@
       "set": "Twilight Masquerade",
       "tier": "ultra",
       "char": "A",
-      "price": 1.96
+      "price": 1.93
     },
     {
       "id": "sv06-193",
@@ -2786,14 +2786,14 @@
       "set": "Twilight Masquerade",
       "tier": "ultra",
       "char": "B",
-      "price": 5.06
+      "price": 5.27
     },
     {
       "id": "sv06-197",
       "set": "Twilight Masquerade",
       "tier": "ultra",
       "char": "B",
-      "price": 3.33
+      "price": 3.31
     },
     {
       "id": "sv06-198",
@@ -2807,7 +2807,7 @@
       "set": "Twilight Masquerade",
       "tier": "ultra",
       "char": "A",
-      "price": 3.32
+      "price": 3.19
     },
     {
       "id": "sv06-200",
@@ -2849,7 +2849,7 @@
       "set": "Twilight Masquerade",
       "tier": "ultra",
       "char": "B",
-      "price": 1.47
+      "price": 1.46
     },
     {
       "id": "sv06-206",
@@ -2905,7 +2905,7 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "A",
-      "price": 12.29
+      "price": 12.32
     },
     {
       "id": "sv06-214",
@@ -2919,14 +2919,14 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "A",
-      "price": 12.01
+      "price": 12.22
     },
     {
       "id": "sv06-216",
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 39.02
+      "price": 39.06
     },
     {
       "id": "sv06-217",
@@ -2947,7 +2947,7 @@
       "set": "Twilight Masquerade",
       "tier": "chase",
       "char": "B",
-      "price": 26.55
+      "price": 26.31
     },
     {
       "id": "sv06-220",
@@ -2968,7 +2968,7 @@
       "set": "Twilight Masquerade",
       "tier": "ultra",
       "char": "B",
-      "price": 8.23
+      "price": 8.28
     },
     {
       "id": "sv06-223",
@@ -2989,21 +2989,21 @@
       "set": "Twilight Masquerade",
       "tier": "ultra",
       "char": "B",
-      "price": 3.01
+      "price": 2.98
     },
     {
       "id": "sv06-226",
       "set": "Twilight Masquerade",
       "tier": "ultra",
       "char": "B",
-      "price": 4.07
+      "price": 4.09
     },
     {
       "id": "sv06.5-065",
       "set": "Shrouded Fable",
       "tier": "chase",
       "char": "B",
-      "price": 10
+      "price": 9.91
     },
     {
       "id": "sv06.5-066",
@@ -3024,14 +3024,14 @@
       "set": "Shrouded Fable",
       "tier": "chase",
       "char": "B",
-      "price": 39.93
+      "price": 41.09
     },
     {
       "id": "sv06.5-069",
       "set": "Shrouded Fable",
       "tier": "chase",
       "char": "B",
-      "price": 27.91
+      "price": 27.89
     },
     {
       "id": "sv06.5-070",
@@ -3059,7 +3059,7 @@
       "set": "Shrouded Fable",
       "tier": "chase",
       "char": "B",
-      "price": 9.54
+      "price": 9.72
     },
     {
       "id": "sv06.5-074",
@@ -3101,14 +3101,14 @@
       "set": "Shrouded Fable",
       "tier": "chase",
       "char": "B",
-      "price": 21.25
+      "price": 21.28
     },
     {
       "id": "sv06.5-080",
       "set": "Shrouded Fable",
       "tier": "ultra",
       "char": "B",
-      "price": 3.67
+      "price": 3.62
     },
     {
       "id": "sv06.5-081",
@@ -3122,7 +3122,7 @@
       "set": "Shrouded Fable",
       "tier": "ultra",
       "char": "B",
-      "price": 2.05
+      "price": 2.07
     },
     {
       "id": "sv06.5-083",
@@ -3136,7 +3136,7 @@
       "set": "Shrouded Fable",
       "tier": "ultra",
       "char": "B",
-      "price": 10.15
+      "price": 10.06
     },
     {
       "id": "sv06.5-085",
@@ -3150,35 +3150,35 @@
       "set": "Shrouded Fable",
       "tier": "ultra",
       "char": "B",
-      "price": 2.95
+      "price": 2.98
     },
     {
       "id": "sv06.5-087",
       "set": "Shrouded Fable",
       "tier": "ultra",
       "char": "B",
-      "price": 4.18
+      "price": 4.24
     },
     {
       "id": "sv06.5-088",
       "set": "Shrouded Fable",
       "tier": "ultra",
       "char": "B",
-      "price": 4.02
+      "price": 4.07
     },
     {
       "id": "sv06.5-089",
       "set": "Shrouded Fable",
       "tier": "ultra",
       "char": "B",
-      "price": 5.8
+      "price": 5.97
     },
     {
       "id": "sv06.5-090",
       "set": "Shrouded Fable",
       "tier": "chase",
       "char": "B",
-      "price": 16.83
+      "price": 17.01
     },
     {
       "id": "sv06.5-091",
@@ -3199,7 +3199,7 @@
       "set": "Shrouded Fable",
       "tier": "chase",
       "char": "B",
-      "price": 25.4
+      "price": 25.42
     },
     {
       "id": "sv06.5-094",
@@ -3227,14 +3227,14 @@
       "set": "Shrouded Fable",
       "tier": "ultra",
       "char": "B",
-      "price": 14.75
+      "price": 14.68
     },
     {
       "id": "sv06.5-098",
       "set": "Shrouded Fable",
       "tier": "ultra",
       "char": "B",
-      "price": 51.38
+      "price": 51.51
     },
     {
       "id": "sv06.5-099",
@@ -3255,7 +3255,7 @@
       "set": "Stellar Crown",
       "tier": "chase",
       "char": "B",
-      "price": 5.92
+      "price": 6.19
     },
     {
       "id": "sv07-145",
@@ -3269,7 +3269,7 @@
       "set": "Stellar Crown",
       "tier": "chase",
       "char": "B",
-      "price": 3.64
+      "price": 3.7
     },
     {
       "id": "sv07-147",
@@ -3297,7 +3297,7 @@
       "set": "Stellar Crown",
       "tier": "chase",
       "char": "B",
-      "price": 6.37
+      "price": 5.93
     },
     {
       "id": "sv07-151",
@@ -3339,7 +3339,7 @@
       "set": "Stellar Crown",
       "tier": "ultra",
       "char": "B",
-      "price": 3.19
+      "price": 3.12
     },
     {
       "id": "sv07-157",
@@ -3353,14 +3353,14 @@
       "set": "Stellar Crown",
       "tier": "ultra",
       "char": "A",
-      "price": 7.06
+      "price": 7.1
     },
     {
       "id": "sv07-159",
       "set": "Stellar Crown",
       "tier": "ultra",
       "char": "B",
-      "price": 2.09
+      "price": 2.06
     },
     {
       "id": "sv07-160",
@@ -3395,7 +3395,7 @@
       "set": "Stellar Crown",
       "tier": "ultra",
       "char": "B",
-      "price": 9.34
+      "price": 8.83
     },
     {
       "id": "sv07-165",
@@ -3416,14 +3416,14 @@
       "set": "Stellar Crown",
       "tier": "chase",
       "char": "B",
-      "price": 36.7
+      "price": 37.38
     },
     {
       "id": "sv07-168",
       "set": "Stellar Crown",
       "tier": "chase",
       "char": "B",
-      "price": 16.95
+      "price": 17
     },
     {
       "id": "sv07-169",
@@ -3437,14 +3437,14 @@
       "set": "Stellar Crown",
       "tier": "chase",
       "char": "A",
-      "price": 34.14
+      "price": 34.67
     },
     {
       "id": "sv07-171",
       "set": "Stellar Crown",
       "tier": "chase",
       "char": "B",
-      "price": 10.66
+      "price": 10.49
     },
     {
       "id": "sv07-172",
@@ -3458,21 +3458,21 @@
       "set": "Stellar Crown",
       "tier": "ultra",
       "char": "A",
-      "price": 10.82
+      "price": 10.18
     },
     {
       "id": "sv07-175",
       "set": "Stellar Crown",
       "tier": "ultra",
       "char": "B",
-      "price": 3.08
+      "price": 3.05
     },
     {
       "id": "sv09-160",
       "set": "Journey Together",
       "tier": "chase",
       "char": "B",
-      "price": 1.81
+      "price": 1.67
     },
     {
       "id": "sv09-161",
@@ -3507,14 +3507,14 @@
       "set": "Journey Together",
       "tier": "chase",
       "char": "B",
-      "price": 2.83
+      "price": 2.74
     },
     {
       "id": "sv09-166",
       "set": "Journey Together",
       "tier": "chase",
       "char": "B",
-      "price": 2.25
+      "price": 2.28
     },
     {
       "id": "sv09-167",
@@ -3528,7 +3528,7 @@
       "set": "Journey Together",
       "tier": "chase",
       "char": "B",
-      "price": 6.39
+      "price": 6.45
     },
     {
       "id": "sv09-169",
@@ -3542,7 +3542,7 @@
       "set": "Journey Together",
       "tier": "chase",
       "char": "B",
-      "price": 3.72
+      "price": 3.82
     },
     {
       "id": "sv09-171",
@@ -3563,7 +3563,7 @@
       "set": "Journey Together",
       "tier": "ultra",
       "char": "B",
-      "price": 6.18
+      "price": 6.12
     },
     {
       "id": "sv09-174",
@@ -3598,14 +3598,14 @@
       "set": "Journey Together",
       "tier": "ultra",
       "char": "B",
-      "price": 1.33
+      "price": 1.29
     },
     {
       "id": "sv09-180",
       "set": "Journey Together",
       "tier": "ultra",
       "char": "B",
-      "price": 0.86
+      "price": 0.89
     },
     {
       "id": "sv09-181",
@@ -3619,14 +3619,14 @@
       "set": "Journey Together",
       "tier": "chase",
       "char": "B",
-      "price": 13.48
+      "price": 13.43
     },
     {
       "id": "sv09-183",
       "set": "Journey Together",
       "tier": "chase",
       "char": "B",
-      "price": 22.51
+      "price": 22.37
     },
     {
       "id": "sv09-184",
@@ -3647,14 +3647,14 @@
       "set": "Journey Together",
       "tier": "chase",
       "char": "A",
-      "price": 20.63
+      "price": 20.9
     },
     {
       "id": "sv09-187",
       "set": "Journey Together",
       "tier": "chase",
       "char": "A",
-      "price": 40.78
+      "price": 42.43
     },
     {
       "id": "sv09-188",
@@ -3668,7 +3668,7 @@
       "set": "Journey Together",
       "tier": "ultra",
       "char": "A",
-      "price": 12.5
+      "price": 12.54
     },
     {
       "id": "sv09-190",
@@ -3682,14 +3682,14 @@
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 2.85
+      "price": 2.88
     },
     {
       "id": "sv10-184",
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 9.02
+      "price": 9.31
     },
     {
       "id": "sv10-185",
@@ -3717,14 +3717,14 @@
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 2.97
+      "price": 3.08
     },
     {
       "id": "sv10-189",
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 6.42
+      "price": 6.33
     },
     {
       "id": "sv10-190",
@@ -3745,7 +3745,7 @@
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "A",
-      "price": 7.88
+      "price": 7.93
     },
     {
       "id": "sv10-193",
@@ -3766,7 +3766,7 @@
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 3.18
+      "price": 3.19
     },
     {
       "id": "sv10-196",
@@ -3787,14 +3787,14 @@
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 2.12
+      "price": 2.2
     },
     {
       "id": "sv10-199",
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 5.52
+      "price": 5.37
     },
     {
       "id": "sv10-200",
@@ -3808,28 +3808,28 @@
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "A",
-      "price": 3.33
+      "price": 3.75
     },
     {
       "id": "sv10-202",
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 4.25
+      "price": 4.07
     },
     {
       "id": "sv10-203",
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 16.38
+      "price": 16.51
     },
     {
       "id": "sv10-204",
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 5.69
+      "price": 5.95
     },
     {
       "id": "sv10-205",
@@ -3843,7 +3843,7 @@
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 0.91
+      "price": 0.88
     },
     {
       "id": "sv10-207",
@@ -3857,14 +3857,14 @@
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "A",
-      "price": 3.62
+      "price": 3.65
     },
     {
       "id": "sv10-209",
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "A",
-      "price": 6.15
+      "price": 6.18
     },
     {
       "id": "sv10-210",
@@ -3878,14 +3878,14 @@
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 0.94
+      "price": 0.93
     },
     {
       "id": "sv10-212",
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 1.06
+      "price": 1.04
     },
     {
       "id": "sv10-213",
@@ -3913,14 +3913,14 @@
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 3.11
+      "price": 3.52
     },
     {
       "id": "sv10-217",
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 1.96
+      "price": 1.84
     },
     {
       "id": "sv10-218",
@@ -3934,21 +3934,21 @@
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 3.31
+      "price": 3.06
     },
     {
       "id": "sv10-220",
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 1.48
+      "price": 1.46
     },
     {
       "id": "sv10-221",
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 2.72
+      "price": 2.92
     },
     {
       "id": "sv10-222",
@@ -3962,14 +3962,14 @@
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 1.89
+      "price": 1.92
     },
     {
       "id": "sv10-224",
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 3.49
+      "price": 2.93
     },
     {
       "id": "sv10-225",
@@ -3983,7 +3983,7 @@
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "B",
-      "price": 8.59
+      "price": 8.38
     },
     {
       "id": "sv10-227",
@@ -3997,14 +3997,14 @@
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 13.15
+      "price": 13.05
     },
     {
       "id": "sv10-229",
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "A",
-      "price": 59.93
+      "price": 60.42
     },
     {
       "id": "sv10-230",
@@ -4067,28 +4067,28 @@
       "set": "Destined Rivals",
       "tier": "chase",
       "char": "B",
-      "price": 18.69
+      "price": 18.62
     },
     {
       "id": "sv10-239",
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "A",
-      "price": 18.71
+      "price": 18.98
     },
     {
       "id": "sv10-240",
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "S",
-      "price": 44.15
+      "price": 43.95
     },
     {
       "id": "sv10-241",
       "set": "Destined Rivals",
       "tier": "ultra",
       "char": "S",
-      "price": 20.84
+      "price": 20.55
     },
     {
       "id": "sv10-242",
@@ -4116,7 +4116,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "A",
-      "price": 19.34
+      "price": 19.4
     },
     {
       "id": "sv10.5b-088",
@@ -4151,7 +4151,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 37.43
+      "price": 37.45
     },
     {
       "id": "sv10.5b-093",
@@ -4172,7 +4172,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 14.54
+      "price": 14.58
     },
     {
       "id": "sv10.5b-096",
@@ -4193,14 +4193,14 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 7.8
+      "price": 7.81
     },
     {
       "id": "sv10.5b-099",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 8.61
+      "price": 8.64
     },
     {
       "id": "sv10.5b-100",
@@ -4214,7 +4214,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 9.9
+      "price": 9.85
     },
     {
       "id": "sv10.5b-102",
@@ -4228,28 +4228,28 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 9.13
+      "price": 9.24
     },
     {
       "id": "sv10.5b-104",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 7.38
+      "price": 7.23
     },
     {
       "id": "sv10.5b-105",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 178
+      "price": 177.47
     },
     {
       "id": "sv10.5b-106",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 23.17
+      "price": 23.19
     },
     {
       "id": "sv10.5b-107",
@@ -4277,14 +4277,14 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 8.49
+      "price": 8.5
     },
     {
       "id": "sv10.5b-111",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 6.33
+      "price": 6.28
     },
     {
       "id": "sv10.5b-112",
@@ -4312,7 +4312,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 14.36
+      "price": 14.32
     },
     {
       "id": "sv10.5b-116",
@@ -4333,35 +4333,35 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 21.04
+      "price": 21.11
     },
     {
       "id": "sv10.5b-119",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 10.45
+      "price": 10.42
     },
     {
       "id": "sv10.5b-120",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 8.94
+      "price": 8.92
     },
     {
       "id": "sv10.5b-121",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 5.35
+      "price": 5.36
     },
     {
       "id": "sv10.5b-122",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 7.1
+      "price": 7.01
     },
     {
       "id": "sv10.5b-123",
@@ -4375,7 +4375,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 5.73
+      "price": 5.55
     },
     {
       "id": "sv10.5b-125",
@@ -4424,7 +4424,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 25.05
+      "price": 25.01
     },
     {
       "id": "sv10.5b-132",
@@ -4438,7 +4438,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 5.59
+      "price": 5.51
     },
     {
       "id": "sv10.5b-134",
@@ -4452,14 +4452,14 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 9.74
+      "price": 10.02
     },
     {
       "id": "sv10.5b-136",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 7.3
+      "price": 7.25
     },
     {
       "id": "sv10.5b-137",
@@ -4473,7 +4473,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 13.09
+      "price": 13.08
     },
     {
       "id": "sv10.5b-139",
@@ -4508,7 +4508,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 9.24
+      "price": 9.2
     },
     {
       "id": "sv10.5b-144",
@@ -4529,21 +4529,21 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 20.87
+      "price": 20.83
     },
     {
       "id": "sv10.5b-147",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 48.03
+      "price": 48.04
     },
     {
       "id": "sv10.5b-148",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 25.85
+      "price": 25.77
     },
     {
       "id": "sv10.5b-149",
@@ -4578,7 +4578,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 20.42
+      "price": 20.62
     },
     {
       "id": "sv10.5b-154",
@@ -4592,7 +4592,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 6.97
+      "price": 7.01
     },
     {
       "id": "sv10.5b-156",
@@ -4613,7 +4613,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "ultra",
       "char": "A",
-      "price": 3.96
+      "price": 3.99
     },
     {
       "id": "sv10.5b-159",
@@ -4662,28 +4662,28 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 57.43
+      "price": 57.27
     },
     {
       "id": "sv10.5b-166",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "A",
-      "price": 186.78
+      "price": 189.27
     },
     {
       "id": "sv10.5b-167",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 28.22
+      "price": 28.09
     },
     {
       "id": "sv10.5b-168",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 16.7
+      "price": 16.67
     },
     {
       "id": "sv10.5b-169",
@@ -4704,7 +4704,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 14.29
+      "price": 14.27
     },
     {
       "id": "sv10.5w-088",
@@ -4739,14 +4739,14 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 24.63
+      "price": 24.62
     },
     {
       "id": "sv10.5w-093",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 5.66
+      "price": 5.45
     },
     {
       "id": "sv10.5w-094",
@@ -4788,28 +4788,28 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 9.14
+      "price": 9.13
     },
     {
       "id": "sv10.5w-100",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 8.14
+      "price": 8.06
     },
     {
       "id": "sv10.5w-101",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 19.71
+      "price": 19.68
     },
     {
       "id": "sv10.5w-102",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 12.04
+      "price": 11.98
     },
     {
       "id": "sv10.5w-103",
@@ -4830,14 +4830,14 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "A",
-      "price": 66.35
+      "price": 66.33
     },
     {
       "id": "sv10.5w-106",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 14.96
+      "price": 15.01
     },
     {
       "id": "sv10.5w-107",
@@ -4851,7 +4851,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 7.03
+      "price": 7.05
     },
     {
       "id": "sv10.5w-109",
@@ -4907,28 +4907,28 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 25.67
+      "price": 25.5
     },
     {
       "id": "sv10.5w-117",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 16.21
+      "price": 16.14
     },
     {
       "id": "sv10.5w-118",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 5.21
+      "price": 5.2
     },
     {
       "id": "sv10.5w-119",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 12.14
+      "price": 12.24
     },
     {
       "id": "sv10.5w-120",
@@ -4949,28 +4949,28 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 7.9
+      "price": 7.8
     },
     {
       "id": "sv10.5w-123",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 18.09
+      "price": 18.08
     },
     {
       "id": "sv10.5w-124",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 20.36
+      "price": 20.22
     },
     {
       "id": "sv10.5w-125",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 14.36
+      "price": 14.35
     },
     {
       "id": "sv10.5w-126",
@@ -4991,7 +4991,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 5.29
+      "price": 5.23
     },
     {
       "id": "sv10.5w-129",
@@ -5012,7 +5012,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 9.06
+      "price": 9.09
     },
     {
       "id": "sv10.5w-132",
@@ -5068,14 +5068,14 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 18.38
+      "price": 18.55
     },
     {
       "id": "sv10.5w-140",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 14.26
+      "price": 14.28
     },
     {
       "id": "sv10.5w-141",
@@ -5089,14 +5089,14 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "A",
-      "price": 26.97
+      "price": 26.75
     },
     {
       "id": "sv10.5w-143",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "A",
-      "price": 47.63
+      "price": 47.14
     },
     {
       "id": "sv10.5w-144",
@@ -5117,7 +5117,7 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 11.62
+      "price": 11.57
     },
     {
       "id": "sv10.5w-147",
@@ -5166,14 +5166,14 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 6.22
+      "price": 6.26
     },
     {
       "id": "sv10.5w-154",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 25.36
+      "price": 25.32
     },
     {
       "id": "sv10.5w-155",
@@ -5222,21 +5222,21 @@
       "set": "Black Bolt / White Flare",
       "tier": "ultra",
       "char": "B",
-      "price": 1.1
+      "price": 1.12
     },
     {
       "id": "sv10.5w-162",
       "set": "Black Bolt / White Flare",
       "tier": "ultra",
       "char": "B",
-      "price": 0.85
+      "price": 0.83
     },
     {
       "id": "sv10.5w-163",
       "set": "Black Bolt / White Flare",
       "tier": "ultra",
       "char": "B",
-      "price": 0.8
+      "price": 0.82
     },
     {
       "id": "sv10.5w-164",
@@ -5250,28 +5250,28 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 21.23
+      "price": 21.26
     },
     {
       "id": "sv10.5w-166",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "A",
-      "price": 140.49
+      "price": 139.79
     },
     {
       "id": "sv10.5w-167",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 50.79
+      "price": 50.83
     },
     {
       "id": "sv10.5w-168",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 20.78
+      "price": 20.74
     },
     {
       "id": "sv10.5w-169",
@@ -5285,28 +5285,28 @@
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 12.54
+      "price": 12.67
     },
     {
       "id": "sv10.5w-171",
       "set": "Black Bolt / White Flare",
       "tier": "chase",
       "char": "B",
-      "price": 36.45
+      "price": 36.36
     },
     {
       "id": "me01-133",
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "A",
-      "price": 17.29
+      "price": 17.27
     },
     {
       "id": "me01-134",
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "A",
-      "price": 16.39
+      "price": 16.49
     },
     {
       "id": "me01-135",
@@ -5320,7 +5320,7 @@
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "B",
-      "price": 7.78
+      "price": 7.67
     },
     {
       "id": "me01-137",
@@ -5341,7 +5341,7 @@
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "B",
-      "price": 4.26
+      "price": 4.41
     },
     {
       "id": "me01-140",
@@ -5362,21 +5362,21 @@
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "B",
-      "price": 2.27
+      "price": 2.22
     },
     {
       "id": "me01-143",
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "B",
-      "price": 2.91
+      "price": 2.86
     },
     {
       "id": "me01-144",
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "B",
-      "price": 2.94
+      "price": 3.13
     },
     {
       "id": "me01-145",
@@ -5411,7 +5411,7 @@
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "B",
-      "price": 1.8
+      "price": 1.83
     },
     {
       "id": "me01-150",
@@ -5432,7 +5432,7 @@
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "B",
-      "price": 2.68
+      "price": 2.74
     },
     {
       "id": "me01-153",
@@ -5446,7 +5446,7 @@
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "B",
-      "price": 6.74
+      "price": 6.67
     },
     {
       "id": "me01-155",
@@ -5467,7 +5467,7 @@
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "B",
-      "price": 1.49
+      "price": 1.51
     },
     {
       "id": "me01-158",
@@ -5481,7 +5481,7 @@
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "A",
-      "price": 5.39
+      "price": 5.18
     },
     {
       "id": "me01-160",
@@ -5495,21 +5495,21 @@
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "A",
-      "price": 3.87
+      "price": 4.1
     },
     {
       "id": "me01-162",
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "B",
-      "price": 1.89
+      "price": 1.85
     },
     {
       "id": "me01-163",
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "A",
-      "price": 3.84
+      "price": 4.09
     },
     {
       "id": "me01-164",
@@ -5537,7 +5537,7 @@
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "B",
-      "price": 5.93
+      "price": 5.8
     },
     {
       "id": "me01-168",
@@ -5551,21 +5551,21 @@
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "B",
-      "price": 21.45
+      "price": 21.4
     },
     {
       "id": "me01-170",
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "B",
-      "price": 0.94
+      "price": 0.9
     },
     {
       "id": "me01-171",
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "B",
-      "price": 0.93
+      "price": 0.86
     },
     {
       "id": "me01-172",
@@ -5579,7 +5579,7 @@
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "B",
-      "price": 5.46
+      "price": 5.3
     },
     {
       "id": "me01-174",
@@ -5593,14 +5593,14 @@
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "B",
-      "price": 4.62
+      "price": 4.27
     },
     {
       "id": "me01-176",
       "set": "Mega Evolution",
       "tier": "ultra",
       "char": "B",
-      "price": 3.57
+      "price": 3.53
     },
     {
       "id": "me01-177",
@@ -5635,7 +5635,7 @@
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "A",
-      "price": 54.77
+      "price": 55.39
     },
     {
       "id": "me01-182",
@@ -5663,7 +5663,7 @@
       "set": "Mega Evolution",
       "tier": "chase",
       "char": "B",
-      "price": 11.5
+      "price": 11.54
     },
     {
       "id": "me01-186",
@@ -5698,7 +5698,7 @@
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "B",
-      "price": 1.29
+      "price": 1.43
     },
     {
       "id": "me02-097",
@@ -5712,14 +5712,14 @@
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "A",
-      "price": 10.68
+      "price": 11.18
     },
     {
       "id": "me02-099",
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "B",
-      "price": 3.23
+      "price": 3.45
     },
     {
       "id": "me02-100",
@@ -5740,21 +5740,21 @@
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "B",
-      "price": 3.34
+      "price": 3.47
     },
     {
       "id": "me02-103",
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "B",
-      "price": 1.58
+      "price": 1.56
     },
     {
       "id": "me02-104",
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "B",
-      "price": 1.79
+      "price": 1.95
     },
     {
       "id": "me02-105",
@@ -5768,21 +5768,21 @@
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "B",
-      "price": 13.47
+      "price": 12.81
     },
     {
       "id": "me02-107",
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "B",
-      "price": 1.78
+      "price": 1.81
     },
     {
       "id": "me02-108",
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 1.7
+      "price": 1.78
     },
     {
       "id": "me02-109",
@@ -5803,14 +5803,14 @@
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 1.02
+      "price": 1.1
     },
     {
       "id": "me02-112",
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 1.46
+      "price": 1.42
     },
     {
       "id": "me02-113",
@@ -5824,14 +5824,14 @@
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 1.19
+      "price": 1.29
     },
     {
       "id": "me02-115",
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 1.82
+      "price": 1.98
     },
     {
       "id": "me02-116",
@@ -5845,7 +5845,7 @@
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 0.68
+      "price": 0.79
     },
     {
       "id": "me02-118",
@@ -5866,28 +5866,28 @@
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 0.88
+      "price": 0.85
     },
     {
       "id": "me02-121",
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 0.71
+      "price": 0.72
     },
     {
       "id": "me02-122",
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 0.71
+      "price": 0.74
     },
     {
       "id": "me02-123",
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "B",
-      "price": 1.14
+      "price": 1.16
     },
     {
       "id": "me02-124",
@@ -5915,7 +5915,7 @@
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "B",
-      "price": 16.91
+      "price": 16.82
     },
     {
       "id": "me02-128",
@@ -5929,14 +5929,14 @@
       "set": "Phantasmal Flames",
       "tier": "chase",
       "char": "B",
-      "price": 16.05
+      "price": 15.57
     },
     {
       "id": "me02-130",
       "set": "Phantasmal Flames",
       "tier": "ultra",
       "char": "S",
-      "price": 177.2
+      "price": 178.4
     },
     {
       "id": "me02.5-218",
@@ -5957,14 +5957,14 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 2.37
+      "price": 2.51
     },
     {
       "id": "me02.5-221",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 4.64
+      "price": 4.77
     },
     {
       "id": "me02.5-222",
@@ -5978,7 +5978,7 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 2.88
+      "price": 3.02
     },
     {
       "id": "me02.5-224",
@@ -6013,7 +6013,7 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 3.12
+      "price": 3.23
     },
     {
       "id": "me02.5-229",
@@ -6048,14 +6048,14 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 3.8
+      "price": 3.91
     },
     {
       "id": "me02.5-234",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 6.23
+      "price": 6.19
     },
     {
       "id": "me02.5-235",
@@ -6097,7 +6097,7 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 3.85
+      "price": 3.83
     },
     {
       "id": "me02.5-241",
@@ -6125,35 +6125,35 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 6.54
+      "price": 6.66
     },
     {
       "id": "me02.5-245",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 2.1
+      "price": 1.99
     },
     {
       "id": "me02.5-246",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 3.92
+      "price": 4.22
     },
     {
       "id": "me02.5-247",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 4.18
+      "price": 4.65
     },
     {
       "id": "me02.5-248",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 3.3
+      "price": 3.24
     },
     {
       "id": "me02.5-249",
@@ -6174,28 +6174,28 @@
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "A",
-      "price": 1.69
+      "price": 1.61
     },
     {
       "id": "me02.5-252",
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 0.63
+      "price": 0.65
     },
     {
       "id": "me02.5-253",
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 1.27
+      "price": 1.26
     },
     {
       "id": "me02.5-254",
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 0.74
+      "price": 0.75
     },
     {
       "id": "me02.5-255",
@@ -6209,42 +6209,42 @@
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 6.13
+      "price": 6.61
     },
     {
       "id": "me02.5-257",
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 1.77
+      "price": 1.81
     },
     {
       "id": "me02.5-258",
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 0.63
+      "price": 0.62
     },
     {
       "id": "me02.5-259",
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 0.52
+      "price": 0.49
     },
     {
       "id": "me02.5-260",
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 0.61
+      "price": 0.64
     },
     {
       "id": "me02.5-261",
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 0.77
+      "price": 0.69
     },
     {
       "id": "me02.5-262",
@@ -6258,21 +6258,21 @@
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 0.95
+      "price": 0.92
     },
     {
       "id": "me02.5-264",
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "B",
-      "price": 5.74
+      "price": 5.83
     },
     {
       "id": "me02.5-272",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 43.46
+      "price": 43.72
     },
     {
       "id": "me02.5-273",
@@ -6286,7 +6286,7 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 63.49
+      "price": 63.52
     },
     {
       "id": "me02.5-275",
@@ -6300,21 +6300,21 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "S",
-      "price": 535.53
+      "price": 535.19
     },
     {
       "id": "me02.5-277",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "S",
-      "price": 194.89
+      "price": 195
     },
     {
       "id": "me02.5-278",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 16.71
+      "price": 16.87
     },
     {
       "id": "me02.5-279",
@@ -6335,7 +6335,7 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "S",
-      "price": 175.68
+      "price": 175.41
     },
     {
       "id": "me02.5-282",
@@ -6349,21 +6349,21 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 37.26
+      "price": 37.31
     },
     {
       "id": "me02.5-284",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "S",
-      "price": 570.08
+      "price": 582.31
     },
     {
       "id": "me02.5-285",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "B",
-      "price": 36.33
+      "price": 36.76
     },
     {
       "id": "me02.5-286",
@@ -6391,14 +6391,14 @@
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "A",
-      "price": 59.19
+      "price": 59.68
     },
     {
       "id": "me02.5-290",
       "set": "Ascended Heroes",
       "tier": "chase",
       "char": "S",
-      "price": 361.6
+      "price": 359.93
     },
     {
       "id": "me02.5-291",
@@ -6426,7 +6426,7 @@
       "set": "Ascended Heroes",
       "tier": "ultra",
       "char": "S",
-      "price": 198.57
+      "price": 198.48
     },
     {
       "id": "me02.5-295",
@@ -6468,7 +6468,7 @@
       "set": "Chaos Rising",
       "tier": "chase",
       "char": "A",
-      "price": 4.01
+      "price": 3.84
     },
     {
       "id": "me04-092",
@@ -6482,7 +6482,7 @@
       "set": "Chaos Rising",
       "tier": "chase",
       "char": "B",
-      "price": 1.67
+      "price": 1.49
     },
     {
       "id": "me04-094",
@@ -6510,7 +6510,7 @@
       "set": "Chaos Rising",
       "tier": "chase",
       "char": "B",
-      "price": 1.2
+      "price": 1.09
     },
     {
       "id": "me04-098",
@@ -6538,7 +6538,7 @@
       "set": "Chaos Rising",
       "tier": "ultra",
       "char": "B",
-      "price": 2.09
+      "price": 1.89
     },
     {
       "id": "me04-102",
@@ -6552,21 +6552,21 @@
       "set": "Chaos Rising",
       "tier": "ultra",
       "char": "B",
-      "price": 1.12
+      "price": 1.13
     },
     {
       "id": "me04-104",
       "set": "Chaos Rising",
       "tier": "ultra",
       "char": "B",
-      "price": 2.39
+      "price": 2.67
     },
     {
       "id": "me04-105",
       "set": "Chaos Rising",
       "tier": "ultra",
       "char": "B",
-      "price": 3.29
+      "price": 3.36
     },
     {
       "id": "me04-106",
@@ -6601,7 +6601,7 @@
       "set": "Chaos Rising",
       "tier": "ultra",
       "char": "B",
-      "price": 0.85
+      "price": 0.93
     },
     {
       "id": "me04-111",
@@ -6615,7 +6615,7 @@
       "set": "Chaos Rising",
       "tier": "ultra",
       "char": "B",
-      "price": 1.07
+      "price": 1.13
     },
     {
       "id": "me04-113",
@@ -6629,7 +6629,7 @@
       "set": "Chaos Rising",
       "tier": "ultra",
       "char": "B",
-      "price": 2.91
+      "price": 2.81
     },
     {
       "id": "me04-115",
@@ -6643,35 +6643,35 @@
       "set": "Chaos Rising",
       "tier": "chase",
       "char": "S",
-      "price": 128.12
+      "price": 121.88
     },
     {
       "id": "me04-117",
       "set": "Chaos Rising",
       "tier": "chase",
       "char": "B",
-      "price": 19.69
+      "price": 20.14
     },
     {
       "id": "me04-118",
       "set": "Chaos Rising",
       "tier": "chase",
       "char": "B",
-      "price": 22.64
+      "price": 22.27
     },
     {
       "id": "me04-119",
       "set": "Chaos Rising",
       "tier": "chase",
       "char": "B",
-      "price": 36.25
+      "price": 36.13
     },
     {
       "id": "me04-120",
       "set": "Chaos Rising",
       "tier": "chase",
       "char": "B",
-      "price": 19.81
+      "price": 19.28
     },
     {
       "id": "me04-121",
@@ -6692,7 +6692,7 @@
       "set": "Pitch Black",
       "tier": "chase",
       "char": "B",
-      "price": 1.39
+      "price": 1.28
     },
     {
       "id": "me05-086",
@@ -6706,7 +6706,7 @@
       "set": "Pitch Black",
       "tier": "chase",
       "char": "B",
-      "price": 4.16
+      "price": 4.13
     },
     {
       "id": "me05-088",
@@ -6734,14 +6734,14 @@
       "set": "Pitch Black",
       "tier": "chase",
       "char": "B",
-      "price": 1.75
+      "price": 1.78
     },
     {
       "id": "me05-092",
       "set": "Pitch Black",
       "tier": "chase",
       "char": "B",
-      "price": 1.29
+      "price": 1.14
     },
     {
       "id": "me05-093",
@@ -6769,35 +6769,35 @@
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 1.61
+      "price": 1.6
     },
     {
       "id": "me05-097",
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 2.81
+      "price": 2.74
     },
     {
       "id": "me05-098",
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 5.34
+      "price": 4.73
     },
     {
       "id": "me05-099",
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 4.79
+      "price": 4.44
     },
     {
       "id": "me05-100",
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 2.03
+      "price": 1.75
     },
     {
       "id": "me05-101",
@@ -6818,7 +6818,7 @@
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 3.46
+      "price": 3.47
     },
     {
       "id": "me05-104",
@@ -6839,7 +6839,7 @@
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 1.18
+      "price": 1.22
     },
     {
       "id": "me05-107",
@@ -6860,14 +6860,14 @@
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 5.73
+      "price": 5.12
     },
     {
       "id": "me05-110",
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 0.84
+      "price": 0.86
     },
     {
       "id": "me05-111",
@@ -6881,7 +6881,7 @@
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "B",
-      "price": 1.37
+      "price": 1.38
     },
     {
       "id": "me05-113",
@@ -6902,14 +6902,14 @@
       "set": "Pitch Black",
       "tier": "chase",
       "char": "B",
-      "price": 27.23
+      "price": 28.31
     },
     {
       "id": "me05-116",
       "set": "Pitch Black",
       "tier": "chase",
       "char": "A",
-      "price": 141.82
+      "price": 140.43
     },
     {
       "id": "me05-117",
@@ -6930,14 +6930,14 @@
       "set": "Pitch Black",
       "tier": "chase",
       "char": "B",
-      "price": 24.88
+      "price": 24.16
     },
     {
       "id": "me05-120",
       "set": "Pitch Black",
       "tier": "ultra",
       "char": "A",
-      "price": 122.28
+      "price": 123.21
     }
   ]
 }
