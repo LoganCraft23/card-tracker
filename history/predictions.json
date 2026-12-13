@@ -1837,6 +1837,17 @@
       "src": "history",
       "band": "chase",
       "f": 57.23
+    },
+    {
+      "d": "2026-12-13",
+      "p": 35.71,
+      "lo": 35.87,
+      "hi": 54.83,
+      "s": "BUY",
+      "c": 0.73,
+      "src": "history",
+      "band": "chase",
+      "f": 57.14
     }
   ],
   "Lucario Shiny | Paldean Fates": [
@@ -2889,6 +2900,17 @@
       "src": "history",
       "band": "chase",
       "f": 30.19
+    },
+    {
+      "d": "2026-12-13",
+      "p": 18.9,
+      "lo": 21.12,
+      "hi": 26.88,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 30.24
     }
   ],
   "Charmeleon Shiny | Paldean Fates": [
@@ -3875,6 +3897,17 @@
       "src": "history",
       "band": "chase",
       "f": 21.49
+    },
+    {
+      "d": "2026-12-13",
+      "p": 13.64,
+      "lo": 15.24,
+      "hi": 19.4,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 21.82
     }
   ],
   "Alakazam ex Shiny | Paldean Fates": [
@@ -4608,6 +4641,17 @@
       "src": "history",
       "band": "chase",
       "f": 9.46
+    },
+    {
+      "d": "2026-12-13",
+      "p": 5.31,
+      "lo": 5.42,
+      "hi": 7.64,
+      "s": "BUY",
+      "c": 0.85,
+      "src": "history",
+      "band": "chase",
+      "f": 8.5
     }
   ],
   "Ralts Shiny | Paldean Fates": [
@@ -5641,6 +5685,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 10.56,
+      "lo": 10.92,
+      "hi": 15.06,
+      "s": "BUY",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 16.9
+    },
+    {
+      "d": "2026-12-13",
       "p": 10.56,
       "lo": 10.92,
       "hi": 15.06,
@@ -6690,6 +6745,17 @@
       "src": "history",
       "band": "chase",
       "f": 19.55
+    },
+    {
+      "d": "2026-12-13",
+      "p": 12.14,
+      "lo": 12.4,
+      "hi": 17.46,
+      "s": "BUY",
+      "c": 0.85,
+      "src": "history",
+      "band": "chase",
+      "f": 19.42
     }
   ],
   "Ceruledge Shiny | Paldean Fates": [
@@ -8556,6 +8622,17 @@
       "src": "history",
       "band": "chase",
       "f": 31.82
+    },
+    {
+      "d": "2026-12-13",
+      "p": 19.9,
+      "lo": 21.01,
+      "hi": 26.75,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 31.84
     }
   ],
   "Gardevoir ex Shiny | Paldean Fates": [
@@ -9586,6 +9663,17 @@
       "src": "history",
       "band": "chase",
       "f": 13.3
+    },
+    {
+      "d": "2026-12-13",
+      "p": 8.37,
+      "lo": 8.14,
+      "hi": 12.45,
+      "s": "BUY",
+      "c": 0.73,
+      "src": "history",
+      "band": "chase",
+      "f": 13.39
     }
   ],
   "Yveltal IR | Paradox Rift": [
@@ -10576,6 +10664,17 @@
       "src": "history",
       "band": "chase",
       "f": 35.41
+    },
+    {
+      "d": "2026-12-13",
+      "p": 22.76,
+      "lo": 22.95,
+      "hi": 31.67,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 36.42
     }
   ],
   "Slowpoke Shiny | Paldean Fates": [
@@ -11540,6 +11639,17 @@
       "src": "history",
       "band": "chase",
       "f": 32.03
+    },
+    {
+      "d": "2026-12-13",
+      "p": 20.17,
+      "lo": 19.38,
+      "hi": 30.24,
+      "s": "BUY",
+      "c": 0.7,
+      "src": "history",
+      "band": "chase",
+      "f": 32.27
     }
   ],
   "Ninetales IR | Obsidian Flames": [
@@ -12570,6 +12680,17 @@
       "src": "history",
       "band": "chase",
       "f": 52.75
+    },
+    {
+      "d": "2026-12-13",
+      "p": 33.84,
+      "lo": 35.74,
+      "hi": 45.48,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 54.14
     }
   ],
   "Hisuian Growlithe IR | Twilight Masquerade": [
@@ -13567,6 +13688,17 @@
       "src": "history",
       "band": "chase",
       "f": 41.78
+    },
+    {
+      "d": "2026-12-13",
+      "p": 26.1,
+      "lo": 26.98,
+      "hi": 37.23,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 41.76
     }
   ],
   "Zorua IR | Shrouded Fable": [
@@ -14520,6 +14652,17 @@
       "src": "history",
       "band": "chase",
       "f": 18.4
+    },
+    {
+      "d": "2026-12-13",
+      "p": 20.16,
+      "lo": 21.82,
+      "hi": 27.77,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 18.35
     }
   ],
   "Teal Mask Ogerpon ex SIR | Twilight Masquerade": [
@@ -15561,6 +15704,17 @@
       "src": "history",
       "band": "chase",
       "f": 30
+    },
+    {
+      "d": "2026-12-13",
+      "p": 18.81,
+      "lo": 20.36,
+      "hi": 25.91,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 30.1
     }
   ],
   "Hearthflame Mask Ogerpon ex SIR | Twilight Masquerade": [
@@ -16602,6 +16756,17 @@
       "src": "history",
       "band": "chase",
       "f": 16.86
+    },
+    {
+      "d": "2026-12-13",
+      "p": 10.32,
+      "lo": 11.17,
+      "hi": 14.22,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 16.51
     }
   ],
   "Kirlia Shiny | Paldean Fates": [
@@ -17610,6 +17775,17 @@
       "src": "history",
       "band": "chase",
       "f": 12.99
+    },
+    {
+      "d": "2026-12-13",
+      "p": 8.23,
+      "lo": 8.91,
+      "hi": 11.34,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 13.17
     }
   ],
   "Metagross IR | Temporal Forces": [
@@ -18486,6 +18662,17 @@
       "src": "history",
       "band": "chase",
       "f": 50.06
+    },
+    {
+      "d": "2026-12-13",
+      "p": 31.91,
+      "lo": 34.54,
+      "hi": 43.96,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 51.06
     }
   ],
   "Roaring Moon ex SIR | Paradox Rift": [
@@ -19318,6 +19505,17 @@
       "src": "history",
       "band": "chase",
       "f": 48.61
+    },
+    {
+      "d": "2026-12-13",
+      "p": 30.3,
+      "lo": 32,
+      "hi": 40.72,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 48.48
     }
   ],
   "Terapagos ex SIR | Stellar Crown": [
@@ -20337,6 +20535,17 @@
       "src": "history",
       "band": "chase",
       "f": 25.86
+    },
+    {
+      "d": "2026-12-13",
+      "p": 34.49,
+      "lo": 37.33,
+      "hi": 47.51,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 25.65
     }
   ],
   "Litten IR | Temporal Forces": [
@@ -21356,6 +21565,17 @@
       "src": "history",
       "band": "chase",
       "f": 60.1
+    },
+    {
+      "d": "2026-12-13",
+      "p": 37.72,
+      "lo": 36.23,
+      "hi": 56.56,
+      "s": "BUY",
+      "c": 0.7,
+      "src": "history",
+      "band": "chase",
+      "f": 60.35
     }
   ],
   "Wellspring Mask Ogerpon ex SIR | Twilight Masquerade": [
@@ -22397,6 +22617,17 @@
       "src": "history",
       "band": "chase",
       "f": 19.71
+    },
+    {
+      "d": "2026-12-13",
+      "p": 12.24,
+      "lo": 13.25,
+      "hi": 16.86,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 19.58
     }
   ],
   "Riolu Shiny | Paldean Fates": [
@@ -23399,6 +23630,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 10.11,
+      "lo": 10.94,
+      "hi": 13.93,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 16.18
+    },
+    {
+      "d": "2026-12-13",
       "p": 10.11,
       "lo": 10.94,
       "hi": 13.93,
@@ -24440,6 +24682,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 14.51,
+      "lo": 15.71,
+      "hi": 19.99,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 23.22
+    },
+    {
+      "d": "2026-12-13",
       "p": 14.51,
       "lo": 15.71,
       "hi": 19.99,
@@ -26050,6 +26303,17 @@
       "src": "history",
       "band": "chase",
       "f": 13.46
+    },
+    {
+      "d": "2026-12-13",
+      "p": 8.37,
+      "lo": 8.37,
+      "hi": 11.55,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 13.39
     }
   ],
   "Torkoal IR | Twilight Masquerade": [
@@ -27069,6 +27333,17 @@
       "src": "history",
       "band": "chase",
       "f": 16.42
+    },
+    {
+      "d": "2026-12-13",
+      "p": 10.28,
+      "lo": 10.28,
+      "hi": 14.19,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 16.45
     }
   ],
   "Lileep IR | Stellar Crown": [
@@ -27421,6 +27696,17 @@
       "src": "history",
       "band": "chase",
       "f": 5.14
+    },
+    {
+      "d": "2026-12-13",
+      "p": 6.85,
+      "lo": 7.17,
+      "hi": 9.13,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 5.09
     }
   ],
   "Mime Jr. Shiny | Paldean Fates": [
@@ -28185,6 +28471,17 @@
       "src": "cardmarket",
       "band": "chase",
       "f": 12.46
+    },
+    {
+      "d": "2026-12-13",
+      "p": 7.63,
+      "lo": 7.63,
+      "hi": 10.53,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "cardmarket",
+      "band": "chase",
+      "f": 12.21
     }
   ],
   "Larvitar IR | Obsidian Flames": [
@@ -29006,6 +29303,17 @@
       "src": "history",
       "band": "chase",
       "f": 9.2
+    },
+    {
+      "d": "2026-12-13",
+      "p": 5.73,
+      "lo": 6,
+      "hi": 7.64,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 9.17
     }
   ],
   "Pidgeotto IR | Obsidian Flames": [
@@ -32972,6 +33280,17 @@
       "src": "history",
       "band": "chase",
       "f": 26.05
+    },
+    {
+      "d": "2026-12-13",
+      "p": 16.28,
+      "lo": 17.05,
+      "hi": 21.7,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 26.05
     }
   ],
   "Gimmighoul IR | Paradox Rift": [
@@ -33412,6 +33731,17 @@
       "src": "history",
       "band": "chase",
       "f": 19.76
+    },
+    {
+      "d": "2026-12-13",
+      "p": 12.3,
+      "lo": 11.43,
+      "hi": 17.84,
+      "s": "HOLD",
+      "c": 0.7,
+      "src": "history",
+      "band": "chase",
+      "f": 19.68
     }
   ],
   "Relicanth IR | Temporal Forces": [
@@ -33980,6 +34310,17 @@
       "src": "history",
       "band": "chase",
       "f": 14.77
+    },
+    {
+      "d": "2026-12-13",
+      "p": 8.91,
+      "lo": 9.33,
+      "hi": 11.88,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 14.26
     }
   ],
   "Pidgeot ex SIR | Obsidian Flames": [
@@ -35259,6 +35600,17 @@
       "src": "history",
       "band": "chase",
       "f": 21.42
+    },
+    {
+      "d": "2026-12-13",
+      "p": 13.66,
+      "lo": 13.66,
+      "hi": 18.85,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 21.86
     }
   ],
   "Tapu Bulu IR | Shrouded Fable": [
@@ -35567,6 +35919,17 @@
       "src": "history",
       "band": "chase",
       "f": 9.06
+    },
+    {
+      "d": "2026-12-13",
+      "p": 10.1,
+      "lo": 10.1,
+      "hi": 13.94,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 9.2
     }
   ],
   "Sunflora IR | Twilight Masquerade": [
@@ -37290,6 +37653,17 @@
       "src": "history",
       "band": "chase",
       "f": 19.42
+    },
+    {
+      "d": "2026-12-13",
+      "p": 11.9,
+      "lo": 12.46,
+      "hi": 15.86,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 19.04
     }
   ],
   "Lechonk IR | Obsidian Flames": [
@@ -37829,6 +38203,17 @@
       "src": "history",
       "band": "chase",
       "f": 16.26
+    },
+    {
+      "d": "2026-12-13",
+      "p": 10.57,
+      "lo": 10.57,
+      "hi": 14.59,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 16.91
     }
   ],
   "Lacey SIR | Stellar Crown": [
@@ -38826,6 +39211,17 @@
       "src": "history",
       "band": "chase",
       "f": 11.9
+    },
+    {
+      "d": "2026-12-13",
+      "p": 15.82,
+      "lo": 16.57,
+      "hi": 21.08,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 11.77
     }
   ],
   "Scyther Shiny | Paldean Fates": [
@@ -39636,6 +40032,17 @@
       "src": "history",
       "band": "chase",
       "f": 15.58
+    },
+    {
+      "d": "2026-12-13",
+      "p": 9.66,
+      "lo": 10.12,
+      "hi": 12.87,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 15.46
     }
   ],
   "Milcery IR | Stellar Crown": [
@@ -40065,6 +40472,17 @@
       "src": "history",
       "band": "chase",
       "f": 13.14
+    },
+    {
+      "d": "2026-12-13",
+      "p": 14.16,
+      "lo": 14.16,
+      "hi": 19.54,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 12.89
     }
   ],
   "Lickitung IR | Temporal Forces": [
@@ -40666,6 +41084,17 @@
       "src": "history",
       "band": "chase",
       "f": 43.34
+    },
+    {
+      "d": "2026-12-13",
+      "p": 27.22,
+      "lo": 27.22,
+      "hi": 37.56,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 43.55
     }
   ],
   "Tinkatink Shiny | Paldean Fates": [
@@ -41148,6 +41577,17 @@
       "src": "history",
       "band": "chase",
       "f": 15.9
+    },
+    {
+      "d": "2026-12-13",
+      "p": 9.91,
+      "lo": 9.91,
+      "hi": 13.68,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 15.86
     }
   ],
   "Bronzor IR | Temporal Forces": [
@@ -41500,6 +41940,17 @@
       "src": "history",
       "band": "chase",
       "f": 12.32
+    },
+    {
+      "d": "2026-12-13",
+      "p": 7.77,
+      "lo": 8.14,
+      "hi": 10.36,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 12.43
     }
   ],
   "Poltchageist IR | Twilight Masquerade": [
@@ -42094,6 +42545,17 @@
       "src": "history",
       "band": "chase",
       "f": 16.94
+    },
+    {
+      "d": "2026-12-13",
+      "p": 10.49,
+      "lo": 10.99,
+      "hi": 13.98,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 16.78
     }
   ],
   "Eiscue ex SIR | Obsidian Flames": [
@@ -42739,6 +43201,17 @@
       "src": "history",
       "band": "chase",
       "f": 32.3
+    },
+    {
+      "d": "2026-12-13",
+      "p": 35.32,
+      "lo": 35.32,
+      "hi": 48.74,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 32.16
     }
   ],
   "Vanillish IR | Paradox Rift": [
@@ -44152,6 +44625,17 @@
       "lo": 12.13,
       "hi": 15.44,
       "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 20.37
+    },
+    {
+      "d": "2026-12-13",
+      "p": 12.73,
+      "lo": 11.78,
+      "hi": 14.99,
+      "s": "SELL",
       "c": 1,
       "src": "history",
       "band": "chase",
@@ -46381,6 +46865,17 @@
       "src": "history",
       "band": "chase",
       "f": 26.42
+    },
+    {
+      "d": "2026-12-13",
+      "p": 16.75,
+      "lo": 17.54,
+      "hi": 22.32,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 26.8
     }
   ],
   "Deerling IR | Temporal Forces": [
@@ -48532,6 +49027,17 @@
       "src": "history",
       "band": "chase",
       "f": 42.1
+    },
+    {
+      "d": "2026-12-13",
+      "p": 26.49,
+      "lo": 27.74,
+      "hi": 35.31,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 42.38
     }
   ],
   "Pawmi Shiny | Paldean Fates": [
@@ -48744,6 +49250,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 6.12,
+      "lo": 6.12,
+      "hi": 8.45,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 9.79
+    },
+    {
+      "d": "2026-12-13",
       "p": 6.12,
       "lo": 6.12,
       "hi": 8.45,
@@ -49485,6 +50002,17 @@
       "src": "history",
       "band": "chase",
       "f": 28.02
+    },
+    {
+      "d": "2026-12-13",
+      "p": 17.55,
+      "lo": 17.92,
+      "hi": 22.8,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 28.08
     }
   ],
   "Clive SIR | Paldean Fates": [
@@ -50496,6 +51024,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 18.03,
+      "lo": 18.88,
+      "hi": 24.03,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 28.85
+    },
+    {
+      "d": "2026-12-13",
       "p": 18.03,
       "lo": 18.88,
       "hi": 24.03,
@@ -53165,6 +53704,17 @@
       "src": "history",
       "band": "chase",
       "f": 23.24
+    },
+    {
+      "d": "2026-12-13",
+      "p": 25.68,
+      "lo": 26.89,
+      "hi": 34.23,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 23.38
     }
   ],
   "Slowbro Shiny | Paldean Fates": [
@@ -53223,6 +53773,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 17.87,
+      "lo": 20.57,
+      "hi": 28.39,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "cardmarket",
+      "band": "chase",
+      "f": 28.59
+    },
+    {
+      "d": "2026-12-13",
       "p": 17.87,
       "lo": 20.57,
       "hi": 28.39,
@@ -54195,6 +54756,17 @@
       "src": "history",
       "band": "chase",
       "f": 24.94
+    },
+    {
+      "d": "2026-12-13",
+      "p": 27.27,
+      "lo": 28.56,
+      "hi": 36.35,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 24.83
     }
   ],
   "Joltik IR | Paradox Rift": [
@@ -55005,6 +55577,17 @@
       "src": "history",
       "band": "chase",
       "f": 7.3
+    },
+    {
+      "d": "2026-12-13",
+      "p": 9.96,
+      "lo": 10.43,
+      "hi": 13.27,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 7.41
     }
   ],
   "Dusclops IR | Shrouded Fable": [
@@ -55782,6 +56365,17 @@
       "src": "history",
       "band": "chase",
       "f": 25.5
+    },
+    {
+      "d": "2026-12-13",
+      "p": 27.89,
+      "lo": 27.89,
+      "hi": 38.49,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 25.39
     }
   ],
   "Iron Boulder ex SIR | Temporal Forces": [
@@ -56793,6 +57387,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 16.03,
+      "lo": 16.79,
+      "hi": 21.36,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 25.65
+    },
+    {
+      "d": "2026-12-13",
       "p": 16.03,
       "lo": 16.79,
       "hi": 21.36,
@@ -58989,6 +59594,17 @@
       "src": "history",
       "band": "chase",
       "f": 15.38
+    },
+    {
+      "d": "2026-12-13",
+      "p": 9.71,
+      "lo": 10.17,
+      "hi": 12.94,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 15.54
     }
   ],
   "Cufant IR | Shrouded Fable": [
@@ -59755,6 +60371,17 @@
       "src": "history",
       "band": "chase",
       "f": 13.82
+    },
+    {
+      "d": "2026-12-13",
+      "p": 15.64,
+      "lo": 16.38,
+      "hi": 20.84,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 14.24
     }
   ],
   "Tapu Koko ex SIR | Paradox Rift": [
@@ -61474,6 +62101,17 @@
       "src": "history",
       "band": "chase",
       "f": 46.5
+    },
+    {
+      "d": "2026-12-13",
+      "p": 29.08,
+      "lo": 30.45,
+      "hi": 38.76,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 46.53
     }
   ],
   "Munkidori ex SIR | Shrouded Fable": [
@@ -62438,6 +63076,17 @@
       "src": "history",
       "band": "chase",
       "f": 13.04
+    },
+    {
+      "d": "2026-12-13",
+      "p": 14.4,
+      "lo": 15.08,
+      "hi": 19.19,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 13.11
     }
   ],
   "Gloom Shiny | Paldean Fates": [
@@ -65352,6 +66001,17 @@
       "src": "history",
       "band": "chase",
       "f": 33.6
+    },
+    {
+      "d": "2026-12-13",
+      "p": 20.92,
+      "lo": 21.91,
+      "hi": 27.88,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 33.47
     }
   ],
   "Arbok IR | Temporal Forces": [
@@ -67060,6 +67720,17 @@
       "src": "history",
       "band": "chase",
       "f": 33.31
+    },
+    {
+      "d": "2026-12-13",
+      "p": 20.78,
+      "lo": 21.76,
+      "hi": 27.7,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 33.25
     }
   ],
   "Bianca's Devotion SIR | Temporal Forces": [
@@ -68079,6 +68750,17 @@
       "src": "history",
       "band": "chase",
       "f": 44.51
+    },
+    {
+      "d": "2026-12-13",
+      "p": 27.74,
+      "lo": 29.05,
+      "hi": 36.97,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 44.38
     }
   ],
   "Rika SIR | Paradox Rift": [
@@ -68689,6 +69371,17 @@
       "src": "history",
       "band": "chase",
       "f": 14.69
+    },
+    {
+      "d": "2026-12-13",
+      "p": 9.14,
+      "lo": 9.57,
+      "hi": 12.18,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 14.62
     }
   ],
   "Dipplin IR | Twilight Masquerade": [
@@ -69136,6 +69829,17 @@
       "src": "history",
       "band": "chase",
       "f": 18.03
+    },
+    {
+      "d": "2026-12-13",
+      "p": 11.2,
+      "lo": 11.2,
+      "hi": 15.46,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 17.92
     }
   ],
   "Raichu Shiny | Paldean Fates": [
@@ -70488,6 +71192,17 @@
       "src": "history",
       "band": "chase",
       "f": 10.13
+    },
+    {
+      "d": "2026-12-13",
+      "p": 11.21,
+      "lo": 11.74,
+      "hi": 14.94,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 10.21
     }
   ],
   "Bloodmoon Ursaluna ex SIR | Twilight Masquerade": [
@@ -71441,6 +72156,17 @@
       "src": "history",
       "band": "chase",
       "f": 62.5
+    },
+    {
+      "d": "2026-12-13",
+      "p": 39.13,
+      "lo": 40.98,
+      "hi": 52.15,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 62.61
     }
   ],
   "Munkidori IR | Shrouded Fable": [
@@ -72438,6 +73164,17 @@
       "src": "history",
       "band": "chase",
       "f": 19.49
+    },
+    {
+      "d": "2026-12-13",
+      "p": 21.28,
+      "lo": 22.28,
+      "hi": 28.36,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 19.37
     }
   ],
   "Dusknoir IR | Shrouded Fable": [
@@ -74230,6 +74967,17 @@
       "src": "history",
       "band": "chase",
       "f": 7.82
+    },
+    {
+      "d": "2026-12-13",
+      "p": 10.49,
+      "lo": 10.99,
+      "hi": 13.98,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 7.8
     }
   ],
   "Luxray Shiny | Paldean Fates": [
@@ -74963,6 +75711,17 @@
       "src": "history",
       "band": "chase",
       "f": 17.92
+    },
+    {
+      "d": "2026-12-13",
+      "p": 11.18,
+      "lo": 11.18,
+      "hi": 15.43,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 17.89
     }
   ],
   "Cyclizar IR | Paradox Rift": [
@@ -75859,6 +76618,17 @@
       "src": "history",
       "band": "chase",
       "f": 9.76
+    },
+    {
+      "d": "2026-12-13",
+      "p": 6.13,
+      "lo": 6.13,
+      "hi": 8.46,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 9.81
     }
   ],
   "Minun IR | Paradox Rift": [
@@ -77904,6 +78674,17 @@
       "src": "history",
       "band": "chase",
       "f": 21.96
+    },
+    {
+      "d": "2026-12-13",
+      "p": 24.02,
+      "lo": 25.15,
+      "hi": 32.01,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 21.87
     }
   ],
   "Brute Bonnet IR | Paradox Rift": [
@@ -80752,6 +81533,17 @@
       "src": "history",
       "band": "chase",
       "f": 12.68
+    },
+    {
+      "d": "2026-12-13",
+      "p": 16.69,
+      "lo": 17.48,
+      "hi": 22.24,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 12.41
     }
   ],
   "Raboot IR | Stellar Crown": [
@@ -83217,6 +84009,17 @@
       "src": "history",
       "band": "chase",
       "f": 15.86
+    },
+    {
+      "d": "2026-12-13",
+      "p": 10.1,
+      "lo": 10.1,
+      "hi": 13.94,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 16.16
     }
   ],
   "Sinistcha ex SIR | Twilight Masquerade": [
@@ -83554,6 +84357,17 @@
       "src": "history",
       "band": "chase",
       "f": 48.5
+    },
+    {
+      "d": "2026-12-13",
+      "p": 30.27,
+      "lo": 30.27,
+      "hi": 41.77,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 48.43
     }
   ],
   "Aipom IR | Paradox Rift": [
@@ -84371,6 +85185,17 @@
       "src": "history",
       "band": "chase",
       "f": 37.68
+    },
+    {
+      "d": "2026-12-13",
+      "p": 23.31,
+      "lo": 23.31,
+      "hi": 32.17,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 37.3
     }
   ],
   "Gardevoir ex SIR | Paldean Fates": [
@@ -85401,6 +86226,17 @@
       "src": "history",
       "band": "premium",
       "f": 215.82
+    },
+    {
+      "d": "2026-12-13",
+      "p": 133.53,
+      "lo": 144.53,
+      "hi": 183.95,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 213.65
     }
   ],
   "Gastly IR | Temporal Forces": [
@@ -86431,6 +87267,17 @@
       "src": "history",
       "band": "premium",
       "f": 121.18
+    },
+    {
+      "d": "2026-12-13",
+      "p": 75.54,
+      "lo": 81.76,
+      "hi": 104.06,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 120.86
     }
   ],
   "Groudon IR | Paradox Rift": [
@@ -87442,6 +88289,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 86.42,
+      "lo": 91.26,
+      "hi": 116.15,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 138.27
+    },
+    {
+      "d": "2026-12-13",
       "p": 86.42,
       "lo": 91.26,
       "hi": 116.15,
@@ -88480,6 +89338,17 @@
       "src": "history",
       "band": "premium",
       "f": 87.54
+    },
+    {
+      "d": "2026-12-13",
+      "p": 54.85,
+      "lo": 57.44,
+      "hi": 73.1,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 87.76
     }
   ],
   "Horsea IR | Shrouded Fable": [
@@ -89422,6 +90291,17 @@
       "src": "history",
       "band": "chase",
       "f": 34.14
+    },
+    {
+      "d": "2026-12-13",
+      "p": 37.4,
+      "lo": 39.17,
+      "hi": 49.85,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 34.05
     }
   ],
   "Sawsbuck IR | Temporal Forces": [
@@ -90331,6 +91211,17 @@
       "src": "history",
       "band": "chase",
       "f": 73.42
+    },
+    {
+      "d": "2026-12-13",
+      "p": 45.84,
+      "lo": 45.84,
+      "hi": 63.26,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "cardmarket",
+      "band": "chase",
+      "f": 73.34
     }
   ],
   "Eevee IR | Twilight Masquerade": [
@@ -91346,6 +92237,17 @@
       "lo": 87.51,
       "hi": 111.37,
       "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 125.28
+    },
+    {
+      "d": "2026-12-13",
+      "p": 78.3,
+      "lo": 87.51,
+      "hi": 111.37,
+      "s": "HOLD",
       "c": 1,
       "src": "history",
       "band": "premium",
@@ -92380,6 +93282,17 @@
       "src": "history",
       "band": "premium",
       "f": 92.82
+    },
+    {
+      "d": "2026-12-13",
+      "p": 58.01,
+      "lo": 52.55,
+      "hi": 82.03,
+      "s": "HOLD",
+      "c": 0.7,
+      "src": "history",
+      "band": "premium",
+      "f": 92.82
     }
   ],
   "Charmander IR | 151": [
@@ -93399,6 +94312,17 @@
       "src": "history",
       "band": "premium",
       "f": 137.98
+    },
+    {
+      "d": "2026-12-13",
+      "p": 84.23,
+      "lo": 80.79,
+      "hi": 102.83,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 134.77
     }
   ],
   "Snorlax Shiny | Paldean Fates": [
@@ -95404,6 +96328,17 @@
       "src": "history",
       "band": "premium",
       "f": 383.34
+    },
+    {
+      "d": "2026-12-13",
+      "p": 239.59,
+      "lo": 267.77,
+      "hi": 340.79,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 383.34
     }
   ],
   "Charmander Shiny | Paldean Fates": [
@@ -96387,6 +97322,17 @@
       "hi": 44.78,
       "s": "BUY",
       "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 50.37
+    },
+    {
+      "d": "2026-12-13",
+      "p": 31.48,
+      "lo": 33.6,
+      "hi": 46.36,
+      "s": "BUY",
+      "c": 0.88,
       "src": "history",
       "band": "chase",
       "f": 50.37
@@ -97420,6 +98366,17 @@
       "src": "history",
       "band": "premium",
       "f": 111.62
+    },
+    {
+      "d": "2026-12-13",
+      "p": 69.93,
+      "lo": 73.76,
+      "hi": 103.86,
+      "s": "BUY",
+      "c": 0.85,
+      "src": "history",
+      "band": "premium",
+      "f": 111.89
     }
   ],
   "Squirtle IR | Stellar Crown": [
@@ -98450,6 +99407,17 @@
       "src": "history",
       "band": "premium",
       "f": 67.46
+    },
+    {
+      "d": "2026-12-13",
+      "p": 90.45,
+      "lo": 97.9,
+      "hi": 124.6,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 67.27
     }
   ],
   "Bulbasaur IR | Stellar Crown": [
@@ -99480,6 +100448,17 @@
       "src": "history",
       "band": "premium",
       "f": 59.31
+    },
+    {
+      "d": "2026-12-13",
+      "p": 79.56,
+      "lo": 86.12,
+      "hi": 109.6,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 59.17
     }
   ],
   "Charizard ex SIR | Paldean Fates": [
@@ -100499,6 +101478,17 @@
       "src": "history",
       "band": "premium",
       "f": 365.82
+    },
+    {
+      "d": "2026-12-13",
+      "p": 227.75,
+      "lo": 254.53,
+      "hi": 323.95,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 364.4
     }
   ],
   "Ditto Shiny | Paldean Fates": [
@@ -101540,6 +102530,17 @@
       "src": "history",
       "band": "chase",
       "f": 56.82
+    },
+    {
+      "d": "2026-12-13",
+      "p": 35.51,
+      "lo": 36.71,
+      "hi": 50.65,
+      "s": "BUY",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 56.82
     }
   ],
   "Mimikyu Shiny | Paldean Fates": [
@@ -102570,6 +103571,17 @@
       "src": "history",
       "band": "chase",
       "f": 79.62
+    },
+    {
+      "d": "2026-12-13",
+      "p": 49.72,
+      "lo": 51.4,
+      "hi": 70.92,
+      "s": "BUY",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 79.55
     }
   ],
   "Walking Wake ex SIR | Temporal Forces": [
@@ -103380,6 +104392,17 @@
       "src": "history",
       "band": "chase",
       "f": 59.09
+    },
+    {
+      "d": "2026-12-13",
+      "p": 37.18,
+      "lo": 38.93,
+      "hi": 49.55,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 59.49
     }
   ],
   "Iron Crown ex SIR | Temporal Forces": [
@@ -104402,6 +105425,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 41.25,
+      "lo": 43.2,
+      "hi": 54.98,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 66
+    },
+    {
+      "d": "2026-12-13",
       "p": 41.25,
       "lo": 43.2,
       "hi": 54.98,
@@ -105440,6 +106474,17 @@
       "src": "history",
       "band": "premium",
       "f": 58.4
+    },
+    {
+      "d": "2026-12-13",
+      "p": 64.1,
+      "lo": 64.1,
+      "hi": 88.45,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 58.36
     }
   ],
   "Morty's Conviction SIR | Temporal Forces": [
@@ -106382,6 +107427,17 @@
       "src": "history",
       "band": "premium",
       "f": 80.91
+    },
+    {
+      "d": "2026-12-13",
+      "p": 51.47,
+      "lo": 53.9,
+      "hi": 68.6,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 82.35
     }
   ],
   "Gouging Fire ex SIR | Temporal Forces": [
@@ -107401,6 +108457,17 @@
       "src": "history",
       "band": "chase",
       "f": 72.5
+    },
+    {
+      "d": "2026-12-13",
+      "p": 45.31,
+      "lo": 47.45,
+      "hi": 60.39,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 72.5
     }
   ],
   "Chansey IR | Twilight Masquerade": [
@@ -108376,6 +109443,17 @@
       "src": "history",
       "band": "chase",
       "f": 70.51
+    },
+    {
+      "d": "2026-12-13",
+      "p": 43.52,
+      "lo": 45.57,
+      "hi": 58,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 69.63
     }
   ],
   "Lilligant IR | Black Bolt / White Flare": [
@@ -110062,6 +111140,17 @@
       "src": "history",
       "band": "premium",
       "f": 73.5
+    },
+    {
+      "d": "2026-12-13",
+      "p": 66.45,
+      "lo": 61.4,
+      "hi": 78.15,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 73.82
     }
   ],
   "Dachsbun ex SIR | Stellar Crown": [
@@ -111081,6 +112170,17 @@
       "src": "history",
       "band": "premium",
       "f": 54.4
+    },
+    {
+      "d": "2026-12-13",
+      "p": 72.93,
+      "lo": 67.78,
+      "hi": 105.79,
+      "s": "HOLD",
+      "c": 0.7,
+      "src": "history",
+      "band": "premium",
+      "f": 54.24
     }
   ],
   "Perrin SIR | Twilight Masquerade": [
@@ -112111,6 +113211,17 @@
       "src": "history",
       "band": "premium",
       "f": 198.48
+    },
+    {
+      "d": "2026-12-13",
+      "p": 124.04,
+      "lo": 124.05,
+      "hi": 171.17,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 198.46
     }
   ],
   "Carmine SIR | Twilight Masquerade": [
@@ -113152,6 +114263,17 @@
       "src": "history",
       "band": "chase",
       "f": 64.72
+    },
+    {
+      "d": "2026-12-13",
+      "p": 40.72,
+      "lo": 42.64,
+      "hi": 54.27,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 65.15
     }
   ],
   "Plusle IR | Paradox Rift": [
@@ -114629,6 +115751,17 @@
       "src": "history",
       "band": "premium",
       "f": 80.18
+    },
+    {
+      "d": "2026-12-13",
+      "p": 50.1,
+      "lo": 44.21,
+      "hi": 61,
+      "s": "BUY",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 80.16
     }
   ],
   "Duskull IR | Shrouded Fable": [
@@ -115296,6 +116429,17 @@
       "src": "history",
       "band": "chase",
       "f": 37.57
+    },
+    {
+      "d": "2026-12-13",
+      "p": 40.63,
+      "lo": 40.63,
+      "hi": 56.07,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 36.99
     }
   ],
   "Bulbasaur IR | 151": [
@@ -116293,6 +117437,17 @@
       "src": "history",
       "band": "premium",
       "f": 92.27
+    },
+    {
+      "d": "2026-12-13",
+      "p": 58.09,
+      "lo": 53.68,
+      "hi": 68.31,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 92.94
     }
   ],
   "Mega Latias ex SIR | Mega Evolution": [
@@ -117312,6 +118467,17 @@
       "src": "history",
       "band": "premium",
       "f": 81.83
+    },
+    {
+      "d": "2026-12-13",
+      "p": 55.58,
+      "lo": 51.36,
+      "hi": 65.36,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 82.34
     }
   ],
   "Team Rocket's Crobat ex SIR | Destined Rivals": [
@@ -119141,6 +120307,17 @@
       "src": "history",
       "band": "premium",
       "f": 86.91
+    },
+    {
+      "d": "2026-12-13",
+      "p": 54.4,
+      "lo": 50.75,
+      "hi": 70.02,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 87.04
     }
   ],
   "Mega Lucario ex SIR | Mega Evolution": [
@@ -120171,6 +121348,17 @@
       "src": "history",
       "band": "premium",
       "f": 214.87
+    },
+    {
+      "d": "2026-12-13",
+      "p": 145.29,
+      "lo": 139.36,
+      "hi": 177.37,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 215.25
     }
   ],
   "Charizard ex SIR | 151": [
@@ -121168,6 +122356,17 @@
       "src": "history",
       "band": "premium",
       "f": 478.51
+    },
+    {
+      "d": "2026-12-13",
+      "p": 298.87,
+      "lo": 286.68,
+      "hi": 364.86,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 478.19
     }
   ],
   "Pikachu IR | 151": [
@@ -122099,6 +123298,17 @@
       "src": "history",
       "band": "premium",
       "f": 84.4
+    },
+    {
+      "d": "2026-12-13",
+      "p": 52.51,
+      "lo": 48.1,
+      "hi": 66.37,
+      "s": "BUY",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 84.02
     }
   ],
   "Cynthia's Garchomp ex SIR | Destined Rivals": [
@@ -123096,6 +124306,17 @@
       "src": "history",
       "band": "premium",
       "f": 122.36
+    },
+    {
+      "d": "2026-12-13",
+      "p": 148.65,
+      "lo": 90.79,
+      "hi": 175.46,
+      "s": "AVOID",
+      "c": 0.4,
+      "src": "history",
+      "band": "premium",
+      "f": 123.81
     }
   ],
   "Charmeleon IR | 151": [
@@ -125112,6 +126333,17 @@
       "src": "history",
       "band": "premium",
       "f": 196.64
+    },
+    {
+      "d": "2026-12-13",
+      "p": 176.71,
+      "lo": 132.32,
+      "hi": 224.63,
+      "s": "HOLD",
+      "c": 0.58,
+      "src": "history",
+      "band": "premium",
+      "f": 196.3
     }
   ],
   "Charizard ex SIR | Obsidian Flames": [
@@ -126131,6 +127363,17 @@
       "src": "history",
       "band": "premium",
       "f": 145.5
+    },
+    {
+      "d": "2026-12-13",
+      "p": 92.39,
+      "lo": 95.15,
+      "hi": 133.98,
+      "s": "HOLD",
+      "c": 0.85,
+      "src": "history",
+      "band": "premium",
+      "f": 147.82
     }
   ],
   "Houndoom IR | Shrouded Fable": [
@@ -127106,6 +128349,17 @@
       "src": "history",
       "band": "chase",
       "f": 44.55
+    },
+    {
+      "d": "2026-12-13",
+      "p": 49.08,
+      "lo": 49.08,
+      "hi": 67.73,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 44.68
     }
   ],
   "Zorua IR | Black Bolt / White Flare": [
@@ -128198,6 +129452,17 @@
       "src": "cardmarket",
       "band": "premium",
       "f": 81.5
+    },
+    {
+      "d": "2026-12-13",
+      "p": 51.46,
+      "lo": 47.55,
+      "hi": 60.52,
+      "s": "BUY",
+      "c": 1,
+      "src": "cardmarket",
+      "band": "premium",
+      "f": 82.34
     }
   ],
   "Wartortle IR | 151": [
@@ -131427,6 +132692,17 @@
       "src": "history",
       "band": "premium",
       "f": 148.24
+    },
+    {
+      "d": "2026-12-13",
+      "p": 100.3,
+      "lo": 92.68,
+      "hi": 117.95,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 148.6
     }
   ],
   "Blastoise ex SIR | 151": [
@@ -132435,6 +133711,17 @@
       "src": "history",
       "band": "premium",
       "f": 166.45
+    },
+    {
+      "d": "2026-12-13",
+      "p": 103.79,
+      "lo": 95.9,
+      "hi": 122.06,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 166.06
     }
   ],
   "Mega Gardevoir ex SIR | Mega Evolution": [
@@ -133454,6 +134741,17 @@
       "src": "history",
       "band": "premium",
       "f": 208.44
+    },
+    {
+      "d": "2026-12-13",
+      "p": 140.37,
+      "lo": 129.7,
+      "hi": 165.08,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 207.96
     }
   ],
   "Salamence ex SIR | Journey Together": [
@@ -135246,6 +136544,17 @@
       "src": "history",
       "band": "premium",
       "f": 131.34
+    },
+    {
+      "d": "2026-12-13",
+      "p": 80.28,
+      "lo": 74.18,
+      "hi": 94.41,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 128.45
     }
   ],
   "Venusaur ex SIR | 151": [
@@ -136254,6 +137563,17 @@
       "src": "history",
       "band": "premium",
       "f": 138.78
+    },
+    {
+      "d": "2026-12-13",
+      "p": 86.41,
+      "lo": 79.84,
+      "hi": 101.62,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 138.26
     }
   ],
   "Dragonair IR | 151": [
@@ -137654,6 +138974,17 @@
       "src": "history",
       "band": "premium",
       "f": 154.89
+    },
+    {
+      "d": "2026-12-13",
+      "p": 138.77,
+      "lo": 108.03,
+      "hi": 183.39,
+      "s": "BUY",
+      "c": 0.58,
+      "src": "history",
+      "band": "premium",
+      "f": 154.15
     }
   ],
   "Zapdos ex SIR | 151": [
@@ -138662,6 +139993,17 @@
       "src": "history",
       "band": "premium",
       "f": 114.48
+    },
+    {
+      "d": "2026-12-13",
+      "p": 71.75,
+      "lo": 58.84,
+      "hi": 91.84,
+      "s": "HOLD",
+      "c": 0.7,
+      "src": "history",
+      "band": "premium",
+      "f": 114.8
     }
   ],
   "Zekrom ex SIR | Black Bolt / White Flare": [
@@ -139681,6 +141023,17 @@
       "src": "history",
       "band": "premium",
       "f": 209.72
+    },
+    {
+      "d": "2026-12-13",
+      "p": 188.92,
+      "lo": 166.71,
+      "hi": 230.03,
+      "s": "BUY",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 209.86
     }
   ],
   "Misty's Psyduck IR | Destined Rivals": [
@@ -141213,6 +142566,17 @@
       "src": "history",
       "band": "premium",
       "f": 50.21
+    },
+    {
+      "d": "2026-12-13",
+      "p": 60.28,
+      "lo": 35.17,
+      "hi": 67.97,
+      "s": "HOLD",
+      "c": 0.4,
+      "src": "history",
+      "band": "premium",
+      "f": 50.21
     }
   ],
   "Ethan's Ho-Oh ex SIR | Destined Rivals": [
@@ -142199,6 +143563,17 @@
       "src": "history",
       "band": "premium",
       "f": 90.79
+    },
+    {
+      "d": "2026-12-13",
+      "p": 108.74,
+      "lo": 63.45,
+      "hi": 122.62,
+      "s": "AVOID",
+      "c": 0.4,
+      "src": "history",
+      "band": "premium",
+      "f": 90.57
     }
   ],
   "Team Rocket's Mewtwo ex Gold | Destined Rivals": [
@@ -143819,6 +145194,17 @@
       "src": "history",
       "band": "premium",
       "f": 47.1
+    },
+    {
+      "d": "2026-12-13",
+      "p": 51.51,
+      "lo": 44.94,
+      "hi": 61.17,
+      "s": "HOLD",
+      "c": 0.9,
+      "src": "history",
+      "band": "premium",
+      "f": 46.9
     }
   ],
   "Serperior ex SIR | Black Bolt / White Flare": [
@@ -144977,6 +146363,17 @@
       "src": "history",
       "band": "premium",
       "f": 49.67
+    },
+    {
+      "d": "2026-12-13",
+      "p": 79.33,
+      "lo": 70.51,
+      "hi": 89.74,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 49.54
     }
   ],
   "Genesect ex SIR | Black Bolt / White Flare": [
@@ -147755,6 +149152,17 @@
       "src": "history",
       "band": "premium",
       "f": 65.4
+    },
+    {
+      "d": "2026-12-13",
+      "p": 58.95,
+      "lo": 50.04,
+      "hi": 69.04,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 65.48
     }
   ],
   "Krookodile IR | Black Bolt / White Flare": [
@@ -149184,6 +150592,17 @@
       "src": "history",
       "band": "premium",
       "f": 68.08
+    },
+    {
+      "d": "2026-12-13",
+      "p": 61.26,
+      "lo": 54.45,
+      "hi": 69.3,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 68.05
     }
   ],
   "Mega Kangaskhan ex SIR | Mega Evolution": [
@@ -150181,6 +151600,17 @@
       "src": "history",
       "band": "premium",
       "f": 96.01
+    },
+    {
+      "d": "2026-12-13",
+      "p": 64.99,
+      "lo": 50.2,
+      "hi": 63.89,
+      "s": "SELL",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 96.28
     }
   ],
   "Kyurem ex SIR | Black Bolt / White Flare": [
@@ -151178,6 +152608,17 @@
       "src": "history",
       "band": "premium",
       "f": 63.46
+    },
+    {
+      "d": "2026-12-13",
+      "p": 57.36,
+      "lo": 50.98,
+      "hi": 64.89,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 63.72
     }
   ],
   "Lillie's Determination SIR | Mega Evolution": [
@@ -153038,6 +154479,17 @@
       "src": "history",
       "band": "premium",
       "f": 56.41
+    },
+    {
+      "d": "2026-12-13",
+      "p": 67.92,
+      "lo": 37.78,
+      "hi": 73.01,
+      "s": "HOLD",
+      "c": 0.4,
+      "src": "history",
+      "band": "premium",
+      "f": 56.57
     }
   ],
   "Dwebble IR | Black Bolt / White Flare": [
@@ -155171,6 +156623,17 @@
       "src": "history",
       "band": "premium",
       "f": 285.44
+    },
+    {
+      "d": "2026-12-13",
+      "p": 181.73,
+      "lo": 132,
+      "hi": 206.02,
+      "s": "AVOID",
+      "c": 0.7,
+      "src": "history",
+      "band": "premium",
+      "f": 290.77
     }
   ],
   "Mega Froslass ex SIR | Ascended Heroes": [
@@ -156835,6 +158298,17 @@
       "src": "history",
       "band": "premium",
       "f": 189.85
+    },
+    {
+      "d": "2026-12-13",
+      "p": 140.62,
+      "lo": 102.81,
+      "hi": 141.86,
+      "s": "BUY",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 186.6
     }
   ],
   "Marnie's Grimmsnarl ex SIR | Ascended Heroes": [
@@ -159003,6 +160477,17 @@
       "src": "history",
       "band": "premium",
       "f": 242.77
+    },
+    {
+      "d": "2026-12-13",
+      "p": 164.33,
+      "lo": 113.31,
+      "hi": 192.35,
+      "s": "AVOID",
+      "c": 0.58,
+      "src": "history",
+      "band": "premium",
+      "f": 243.46
     }
   ],
   "Mega Zeraora ex SIR | Pitch Black": [
@@ -161079,6 +162564,17 @@
       "src": "history",
       "band": "premium",
       "f": 312
+    },
+    {
+      "d": "2026-12-13",
+      "p": 194.92,
+      "lo": 178.55,
+      "hi": 246.37,
+      "s": "BUY",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 311.87
     }
   ],
   "Mega Greninja ex SIR | Chaos Rising": [
@@ -162098,6 +163594,17 @@
       "src": "history",
       "band": "premium",
       "f": 195.01
+    },
+    {
+      "d": "2026-12-13",
+      "p": 120.64,
+      "lo": 96.61,
+      "hi": 122.96,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 193.02
     }
   ],
   "Team Rocket's Mewtwo ex SIR | Ascended Heroes": [
@@ -163098,6 +164605,17 @@
     },
     {
       "d": "2026-12-12",
+      "p": 175.41,
+      "lo": 168.25,
+      "hi": 214.14,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 280.66
+    },
+    {
+      "d": "2026-12-13",
       "p": 175.41,
       "lo": 168.25,
       "hi": 214.14,
@@ -164136,6 +165654,17 @@
       "src": "history",
       "band": "premium",
       "f": 95.49
+    },
+    {
+      "d": "2026-12-13",
+      "p": 59.42,
+      "lo": 54.9,
+      "hi": 69.88,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 95.07
     }
   ],
   "N's Zoroark ex SIR | Ascended Heroes": [
@@ -165166,6 +166695,17 @@
       "src": "history",
       "band": "premium",
       "f": 147.74
+    },
+    {
+      "d": "2026-12-13",
+      "p": 92.83,
+      "lo": 85.77,
+      "hi": 109.17,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 148.53
     }
   ],
   "Psyduck IR | Ascended Heroes": [
@@ -166566,6 +168106,17 @@
       "src": "history",
       "band": "premium",
       "f": 166.57
+    },
+    {
+      "d": "2026-12-13",
+      "p": 122.57,
+      "lo": 76.58,
+      "hi": 97.47,
+      "s": "AVOID",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 162.65
     }
   ],
   "Haxorus IR | Black Bolt / White Flare": [
@@ -169117,6 +170668,17 @@
       "src": "cardmarket",
       "band": "chase",
       "f": 31.41
+    },
+    {
+      "d": "2026-12-13",
+      "p": 19.39,
+      "lo": 18.93,
+      "hi": 28.94,
+      "s": "HOLD",
+      "c": 0.73,
+      "src": "cardmarket",
+      "band": "chase",
+      "f": 31.02
     }
   ],
   "Sandy Shocks ex SIR | Paradox Rift": [
@@ -172464,6 +174026,17 @@
       "src": "history",
       "band": "premium",
       "f": 186.3
+    },
+    {
+      "d": "2026-12-13",
+      "p": 116.23,
+      "lo": 84.42,
+      "hi": 131.77,
+      "s": "AVOID",
+      "c": 0.7,
+      "src": "history",
+      "band": "premium",
+      "f": 185.97
     }
   ],
   "Infernape IR | Twilight Masquerade": [
@@ -173280,6 +174853,17 @@
       "src": "history",
       "band": "chase",
       "f": 17.84
+    },
+    {
+      "d": "2026-12-13",
+      "p": 11.18,
+      "lo": 11.71,
+      "hi": 14.9,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 17.89
     }
   ],
   "Lillie's Clefairy ex SIR | Ascended Heroes": [
@@ -174085,6 +175669,17 @@
       "src": "history",
       "band": "premium",
       "f": 147.26
+    },
+    {
+      "d": "2026-12-13",
+      "p": 91.93,
+      "lo": 74.35,
+      "hi": 111.34,
+      "s": "HOLD",
+      "c": 0.76,
+      "src": "history",
+      "band": "premium",
+      "f": 147.09
     }
   ],
   "Iono's Bellibolt ex SIR | Ascended Heroes": [
@@ -175180,6 +176775,17 @@
       "src": "history",
       "band": "chase",
       "f": 14.74
+    },
+    {
+      "d": "2026-12-13",
+      "p": 9.18,
+      "lo": 9.18,
+      "hi": 12.67,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 14.69
     }
   ],
   "Morpeko ex SIR | Pitch Black": [
@@ -176084,6 +177690,17 @@
       "src": "history",
       "band": "premium",
       "f": 82.95
+    },
+    {
+      "d": "2026-12-13",
+      "p": 60.15,
+      "lo": 43.93,
+      "hi": 55.92,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 79.82
     }
   ],
   "Mega Feraligatr ex SIR | Ascended Heroes": [
@@ -176988,6 +178605,17 @@
       "src": "history",
       "band": "premium",
       "f": 101.63
+    },
+    {
+      "d": "2026-12-13",
+      "p": 63.6,
+      "lo": 56.53,
+      "hi": 71.94,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 101.76
     }
   ],
   "Cramorant IR | Twilight Masquerade": [
@@ -177480,6 +179108,17 @@
       "src": "history",
       "band": "chase",
       "f": 37.94
+    },
+    {
+      "d": "2026-12-13",
+      "p": 23.69,
+      "lo": 23.69,
+      "hi": 32.69,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 37.9
     }
   ],
   "Keldeo ex SIR | Black Bolt / White Flare": [
@@ -178439,6 +180078,17 @@
       "src": "history",
       "band": "premium",
       "f": 56.32
+    },
+    {
+      "d": "2026-12-13",
+      "p": 50.53,
+      "lo": 44.91,
+      "hi": 57.16,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 56.13
     }
   ],
   "Chien-Pao ex Gold | Paldean Fates": [
@@ -180035,6 +181685,17 @@
       "src": "history",
       "band": "chase",
       "f": 7.34
+    },
+    {
+      "d": "2026-12-13",
+      "p": 9.5,
+      "lo": 9.95,
+      "hi": 12.66,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 8.65
     }
   ],
   "Steelix IR | Paradox Rift": [
@@ -181480,6 +183141,17 @@
       "src": "history",
       "band": "premium",
       "f": 195.68
+    },
+    {
+      "d": "2026-12-13",
+      "p": 132.45,
+      "lo": 99.07,
+      "hi": 136.69,
+      "s": "AVOID",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 196.23
     }
   ],
   "Miraidon ex Gold | Paldean Fates": [
@@ -181937,6 +183609,17 @@
       "src": "cardmarket",
       "band": "chase",
       "f": 23.38
+    },
+    {
+      "d": "2026-12-13",
+      "p": 14.66,
+      "lo": 16.48,
+      "hi": 20.98,
+      "s": "HOLD",
+      "c": 1,
+      "src": "cardmarket",
+      "band": "chase",
+      "f": 23.46
     }
   ],
   "Mega Hawlucha ex SIR | Ascended Heroes": [
@@ -184063,6 +185746,17 @@
       "src": "history",
       "band": "premium",
       "f": 169.34
+    },
+    {
+      "d": "2026-12-13",
+      "p": 108.66,
+      "lo": 68.49,
+      "hi": 94.5,
+      "s": "AVOID",
+      "c": 0.88,
+      "src": "history",
+      "band": "premium",
+      "f": 173.86
     }
   ],
   "Toedscruel IR | Paradox Rift": [
@@ -185211,6 +186905,17 @@
       "src": "history",
       "band": "premium",
       "f": 317.57
+    },
+    {
+      "d": "2026-12-13",
+      "p": 198.23,
+      "lo": 143.98,
+      "hi": 224.73,
+      "s": "AVOID",
+      "c": 0.7,
+      "src": "history",
+      "band": "premium",
+      "f": 317.17
     }
   ],
   "Mega Gengar ex UR | Ascended Heroes": [
@@ -186339,6 +188044,17 @@
       "src": "history",
       "band": "chase",
       "f": 12.14
+    },
+    {
+      "d": "2026-12-13",
+      "p": 7.55,
+      "lo": 7.91,
+      "hi": 10.06,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 12.08
     }
   ],
   "Mega Emboar ex SIR | Ascended Heroes": [
@@ -187093,6 +188809,17 @@
       "src": "history",
       "band": "chase",
       "f": 10.4
+    },
+    {
+      "d": "2026-12-13",
+      "p": 6.91,
+      "lo": 6.91,
+      "hi": 9.54,
+      "s": "HOLD",
+      "c": 0.88,
+      "src": "history",
+      "band": "chase",
+      "f": 11.06
     }
   ],
   "Shiftry IR | Temporal Forces": [
@@ -187832,6 +189559,17 @@
       "src": "history",
       "band": "chase",
       "f": 14.85
+    },
+    {
+      "d": "2026-12-13",
+      "p": 9.25,
+      "lo": 9.69,
+      "hi": 12.33,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 14.8
     }
   ],
   "Jigglypuff Shiny | Paldean Fates": [
@@ -189079,6 +190817,17 @@
       "src": "history",
       "band": "premium",
       "f": 260.38
+    },
+    {
+      "d": "2026-12-13",
+      "p": 311,
+      "lo": 189.95,
+      "hi": 367.09,
+      "s": "HOLD",
+      "c": 0.4,
+      "src": "history",
+      "band": "premium",
+      "f": 259.03
     }
   ],
   "Ledian IR | Stellar Crown": [
@@ -189800,6 +191549,17 @@
       "src": "history",
       "band": "chase",
       "f": 8.22
+    },
+    {
+      "d": "2026-12-13",
+      "p": 5.13,
+      "lo": 5.37,
+      "hi": 6.84,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 8.21
     }
   ],
   "Minccino IR | Black Bolt / White Flare": [
@@ -190358,6 +192118,17 @@
       "src": "history",
       "band": "chase",
       "f": 4.42
+    },
+    {
+      "d": "2026-12-13",
+      "p": 5.79,
+      "lo": 6.06,
+      "hi": 7.72,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 4.31
     }
   ],
   "Garbodor IR | Paradox Rift": [
@@ -192737,6 +194508,17 @@
       "src": "history",
       "band": "chase",
       "f": 8.61
+    },
+    {
+      "d": "2026-12-13",
+      "p": 5.38,
+      "lo": 5.63,
+      "hi": 7.17,
+      "s": "HOLD",
+      "c": 1,
+      "src": "history",
+      "band": "chase",
+      "f": 8.61
     }
   ],
   "Minior IR | Paradox Rift": [
@@ -193227,6 +195009,17 @@
       "src": "history",
       "band": "premium",
       "f": 575.89
+    },
+    {
+      "d": "2026-12-13",
+      "p": 359.14,
+      "lo": 344.49,
+      "hi": 438.44,
+      "s": "BUY",
+      "c": 1,
+      "src": "history",
+      "band": "premium",
+      "f": 574.62
     }
   ],
   "Bloodmoon Ursaluna ex Gold | Twilight Masquerade": [
@@ -194070,6 +195863,19 @@
       "src": "cardmarket",
       "band": "chase",
       "f": 15.7
+    }
+  ],
+  "Whimsicott ex SIR | Black Bolt / White Flare": [
+    {
+      "d": "2026-12-13",
+      "p": 21.25,
+      "lo": 22.12,
+      "hi": 28.15,
+      "s": "HOLD",
+      "c": 1,
+      "src": "cardmarket",
+      "band": "chase",
+      "f": 23.61
     }
   ]
 }
