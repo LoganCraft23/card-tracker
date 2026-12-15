@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T04:14:31.392Z",
-  "totalValue": 1445.47,
+  "updated": "2026-12-15T10:43:42.526Z",
+  "totalValue": 1445.35,
   "costBasis": 0,
   "costedItems": 0,
   "items": [
@@ -13,9 +13,9 @@
       "productId": 490064,
       "qty": 1,
       "paid": null,
-      "value": 41.51,
+      "value": 42.08,
       "modelled": false,
-      "price": 41.51,
+      "price": 42.08,
       "signal": null,
       "reasons": [
         "This set isn't in the lifecycle model, so it's tracked for price only — no signal, no alerts."
@@ -391,6 +391,10 @@
         [
           "2026-12-14",
           41.51
+        ],
+        [
+          "2026-12-15",
+          42.08
         ]
       ]
     },
@@ -403,26 +407,26 @@
       "productId": 676030,
       "qty": 1,
       "paid": null,
-      "value": 10.18,
+      "value": 9.88,
       "modelled": true,
       "phase": "supply-trough",
-      "price": 10.18,
-      "chg30": -0.04233301975540932,
-      "chg90": -0.31769436997319034,
+      "price": 9.88,
+      "chg30": -0.08007448789571689,
+      "chg90": -0.37309644670050757,
       "chg180": null,
       "signal": "HOLD",
       "reasons": [
         "No strong edge either way at current price."
       ],
       "rationale": "No strong edge either way at current price.",
-      "mom": -0.04233301975540932,
+      "mom": -0.08007448789571689,
       "momSource": "history",
       "supplyEvent": null,
       "confidence": 1,
       "confidenceFlags": [],
       "proj": [
-        9.05,
-        11.52
+        8.78,
+        11.18
       ],
       "history": [
         [
@@ -792,6 +796,10 @@
         [
           "2026-12-14",
           10.18
+        ],
+        [
+          "2026-12-15",
+          9.88
         ]
       ]
     },
@@ -804,26 +812,26 @@
       "productId": 642580,
       "qty": 1,
       "paid": null,
-      "value": 9.49,
+      "value": 9.46,
       "modelled": true,
       "phase": "supply-trough",
-      "price": 9.49,
-      "chg30": -0.09099616858237541,
-      "chg90": -0.4751106194690265,
+      "price": 9.46,
+      "chg30": -0.09560229445506692,
+      "chg90": -0.47676991150442466,
       "chg180": null,
       "signal": "HOLD",
       "reasons": [
         "No strong edge either way at current price."
       ],
       "rationale": "No strong edge either way at current price.",
-      "mom": -0.09099616858237541,
+      "mom": -0.09560229445506692,
       "momSource": "history",
       "supplyEvent": null,
       "confidence": 1,
       "confidenceFlags": [],
       "proj": [
-        8.43,
-        10.74
+        8.41,
+        10.7
       ],
       "history": [
         [
@@ -1193,6 +1201,10 @@
         [
           "2026-12-14",
           9.49
+        ],
+        [
+          "2026-12-15",
+          9.46
         ]
       ]
     },
@@ -1205,26 +1217,30 @@
       "productId": 704847,
       "qty": 1,
       "paid": null,
-      "value": 4.38,
+      "value": 3.83,
       "modelled": true,
       "phase": "hype-fade",
-      "price": 4.38,
-      "chg30": -0.1688804554079696,
-      "chg90": -0.5056433408577878,
+      "price": 3.83,
+      "chg30": -0.26346153846153847,
+      "chg90": -0.5744444444444444,
       "chg180": null,
       "signal": "HOLD",
       "reasons": [
-        "No strong edge either way at current price."
+        "Down ~26% over the last month — oversold moves partially bounce.",
+        "No strong edge either way at current price.",
+        "Price confidence is low (US and EU prices disagree) — the projection range is widened to match."
       ],
       "rationale": "No strong edge either way at current price.",
-      "mom": -0.1688804554079696,
+      "mom": -0.26346153846153847,
       "momSource": "history",
       "supplyEvent": null,
-      "confidence": 0.73,
-      "confidenceFlags": [],
+      "confidence": 0.55,
+      "confidenceFlags": [
+        "US and EU prices disagree"
+      ],
       "proj": [
-        2.88,
-        4.4
+        2.55,
+        4.42
       ],
       "history": [
         [
@@ -1594,6 +1610,10 @@
         [
           "2026-12-14",
           4.38
+        ],
+        [
+          "2026-12-15",
+          3.83
         ]
       ]
     },
@@ -1606,12 +1626,12 @@
       "productId": 704844,
       "qty": 1,
       "paid": null,
-      "value": 3.49,
+      "value": 3.5,
       "modelled": true,
       "phase": "hype-fade",
-      "price": 3.49,
-      "chg30": 0.005763688760806921,
-      "chg90": -0.34766355140186905,
+      "price": 3.5,
+      "chg30": 0.06060606060606066,
+      "chg90": -0.3624772313296904,
       "chg180": null,
       "signal": "HOLD",
       "reasons": [
@@ -1619,7 +1639,7 @@
         "Price confidence is low (US and EU prices disagree) — the projection range is widened to match."
       ],
       "rationale": "No strong edge either way at current price.",
-      "mom": 0.005763688760806921,
+      "mom": 0.06060606060606066,
       "momSource": "history",
       "supplyEvent": null,
       "confidence": 0.55,
@@ -1627,8 +1647,8 @@
         "US and EU prices disagree"
       ],
       "proj": [
-        2.12,
-        3.67
+        2.13,
+        3.68
       ],
       "history": [
         [
@@ -1998,6 +2018,10 @@
         [
           "2026-12-14",
           3.49
+        ],
+        [
+          "2026-12-15",
+          3.5
         ]
       ]
     },
@@ -2010,26 +2034,27 @@
       "productId": 704858,
       "qty": 1,
       "paid": null,
-      "value": 6.72,
+      "value": 5.79,
       "modelled": true,
       "phase": "hype-fade",
-      "price": 6.72,
-      "chg30": 0.032258064516129024,
-      "chg90": -0.2541620421753607,
+      "price": 5.79,
+      "chg30": -0.2046703296703297,
+      "chg90": -0.3566666666666667,
       "chg180": null,
       "signal": "AVOID",
       "reasons": [
+        "Down ~20% over the last month — oversold moves partially bounce.",
         "Standard hits from in-print sets keep bleeding as packs get opened."
       ],
       "rationale": "Standard hits from in-print sets keep bleeding as packs get opened.",
-      "mom": 0.032258064516129024,
+      "mom": -0.2046703296703297,
       "momSource": "history",
       "supplyEvent": null,
-      "confidence": 0.85,
+      "confidence": 0.73,
       "confidenceFlags": [],
       "proj": [
-        3.96,
-        5.58
+        3.53,
+        5.4
       ],
       "history": [
         [
@@ -2399,6 +2424,10 @@
         [
           "2026-12-14",
           6.72
+        ],
+        [
+          "2026-12-15",
+          5.79
         ]
       ]
     },
@@ -2411,20 +2440,20 @@
       "productId": 624677,
       "qty": 1,
       "paid": null,
-      "value": 12.28,
+      "value": 13.17,
       "modelled": true,
       "phase": "supply-trough",
-      "price": 12.28,
-      "chg30": 0.017398508699254273,
-      "chg90": -0.21583652618135382,
+      "price": 13.17,
+      "chg30": 0.1432291666666667,
+      "chg90": -0.15359897172236506,
       "chg180": null,
-      "signal": "BUY",
+      "signal": "HOLD",
       "reasons": [
-        "Chase card on a popular Pokemon at the supply trough — the classic accumulation window before the set goes out of print.",
+        "No strong edge either way at current price.",
         "Price confidence is low (US and EU prices disagree) — the projection range is widened to match."
       ],
-      "rationale": "Chase card on a popular Pokemon at the supply trough — the classic accumulation window before the set goes out of print.",
-      "mom": 0.017398508699254273,
+      "rationale": "No strong edge either way at current price.",
+      "mom": 0.1432291666666667,
       "momSource": "history",
       "supplyEvent": null,
       "confidence": 0.7,
@@ -2432,8 +2461,8 @@
         "US and EU prices disagree"
       ],
       "proj": [
-        10.07,
-        15.72
+        10.8,
+        16.86
       ],
       "history": [
         [
@@ -2803,6 +2832,10 @@
         [
           "2026-12-14",
           12.28
+        ],
+        [
+          "2026-12-15",
+          13.17
         ]
       ]
     },
@@ -3165,6 +3198,10 @@
         [
           "2026-12-14",
           25
+        ],
+        [
+          "2026-12-15",
+          25
         ]
       ]
     },
@@ -3526,6 +3563,10 @@
         ],
         [
           "2026-12-14",
+          28.56
+        ],
+        [
+          "2026-12-15",
           28.56
         ]
       ]
@@ -3941,6 +3982,10 @@
         [
           "2026-12-14",
           341.5
+        ],
+        [
+          "2026-12-15",
+          341.5
         ]
       ]
     },
@@ -4354,6 +4399,10 @@
         ],
         [
           "2026-12-14",
+          279.83
+        ],
+        [
+          "2026-12-15",
           279.83
         ]
       ]
@@ -4769,6 +4818,10 @@
         [
           "2026-12-14",
           200.7
+        ],
+        [
+          "2026-12-15",
+          200.7
         ]
       ]
     },
@@ -5182,6 +5235,10 @@
         ],
         [
           "2026-12-14",
+          113.13
+        ],
+        [
+          "2026-12-15",
           113.13
         ]
       ]
@@ -5597,6 +5654,10 @@
         [
           "2026-12-14",
           53.49
+        ],
+        [
+          "2026-12-15",
+          53.49
         ]
       ]
     },
@@ -6011,6 +6072,10 @@
         [
           "2026-12-14",
           49.53
+        ],
+        [
+          "2026-12-15",
+          49.53
         ]
       ]
     },
@@ -6424,6 +6489,10 @@
         ],
         [
           "2026-12-14",
+          36.17
+        ],
+        [
+          "2026-12-15",
           36.17
         ]
       ]
@@ -6867,6 +6936,10 @@
         [
           "2026-12-14",
           36.06
+        ],
+        [
+          "2026-12-15",
+          36.06
         ]
       ]
     },
@@ -7280,6 +7353,10 @@
         ],
         [
           "2026-12-14",
+          21.33
+        ],
+        [
+          "2026-12-15",
           21.33
         ]
       ]
@@ -7723,6 +7800,10 @@
         [
           "2026-12-14",
           18.53
+        ],
+        [
+          "2026-12-15",
+          18.53
         ]
       ]
     },
@@ -8165,6 +8246,10 @@
         [
           "2026-12-14",
           26.49
+        ],
+        [
+          "2026-12-15",
+          26.49
         ]
       ]
     },
@@ -8578,6 +8663,10 @@
         ],
         [
           "2026-12-14",
+          42.25
+        ],
+        [
+          "2026-12-15",
           42.25
         ]
       ]
@@ -8993,6 +9082,10 @@
         [
           "2026-12-14",
           31.29
+        ],
+        [
+          "2026-12-15",
+          31.29
         ]
       ]
     },
@@ -9005,9 +9098,9 @@
       "productId": 85639,
       "qty": 1,
       "paid": null,
-      "value": 19.26,
+      "value": 19.48,
       "modelled": false,
-      "price": 19.26,
+      "price": 19.48,
       "signal": null,
       "reasons": [
         "Vintage card — priced from TCG API since TCGdex has no market data for this printing. Not scored: the lifecycle model is fitted on cards under 3 years old, and a decade-old print is a different regime it hasn't been tested against."
@@ -9407,6 +9500,10 @@
         [
           "2026-12-14",
           19.26
+        ],
+        [
+          "2026-12-15",
+          19.48
         ]
       ]
     },
@@ -9796,6 +9893,10 @@
         ],
         [
           "2026-12-14",
+          34.3
+        ],
+        [
+          "2026-12-15",
           34.3
         ]
       ]
