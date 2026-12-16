@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T06:28:13.106Z",
-  "totalValue": 1448.53,
+  "updated": "2026-12-16T21:39:14.946Z",
+  "totalValue": 1449.69,
   "costBasis": 0,
   "costedItems": 0,
   "items": [
@@ -13,9 +13,9 @@
       "productId": 490064,
       "qty": 1,
       "paid": null,
-      "value": 43.34,
+      "value": 43.54,
       "modelled": false,
-      "price": 43.34,
+      "price": 43.54,
       "signal": null,
       "reasons": [
         "This set isn't in the lifecycle model, so it's tracked for price only — no signal, no alerts."
@@ -398,7 +398,7 @@
         ],
         [
           "2026-12-16",
-          43.34
+          43.54
         ]
       ]
     },
@@ -411,26 +411,26 @@
       "productId": 676030,
       "qty": 1,
       "paid": null,
-      "value": 10.31,
+      "value": 10.32,
       "modelled": true,
       "phase": "supply-trough",
-      "price": 10.31,
-      "chg30": -0.040037243947858445,
-      "chg90": -0.3407928388746803,
+      "price": 10.32,
+      "chg30": -0.03910614525139664,
+      "chg90": -0.32768729641693806,
       "chg180": null,
       "signal": "HOLD",
       "reasons": [
         "No strong edge either way at current price."
       ],
       "rationale": "No strong edge either way at current price.",
-      "mom": -0.040037243947858445,
+      "mom": -0.03910614525139664,
       "momSource": "history",
       "supplyEvent": null,
       "confidence": 1,
       "confidenceFlags": [],
       "proj": [
-        9.16,
-        11.66
+        9.17,
+        11.67
       ],
       "history": [
         [
@@ -807,7 +807,7 @@
         ],
         [
           "2026-12-16",
-          10.31
+          10.32
         ]
       ]
     },
@@ -820,26 +820,26 @@
       "productId": 642580,
       "qty": 1,
       "paid": null,
-      "value": 9.45,
+      "value": 9.37,
       "modelled": true,
       "phase": "supply-trough",
-      "price": 9.45,
-      "chg30": -0.09655831739961773,
-      "chg90": -0.46850393700787407,
+      "price": 9.37,
+      "chg30": -0.10420650095602309,
+      "chg90": -0.4730033745781778,
       "chg180": null,
       "signal": "HOLD",
       "reasons": [
         "No strong edge either way at current price."
       ],
       "rationale": "No strong edge either way at current price.",
-      "mom": -0.09655831739961773,
+      "mom": -0.10420650095602309,
       "momSource": "history",
       "supplyEvent": null,
       "confidence": 1,
       "confidenceFlags": [],
       "proj": [
-        8.4,
-        10.69
+        8.33,
+        10.6
       ],
       "history": [
         [
@@ -1216,7 +1216,7 @@
         ],
         [
           "2026-12-16",
-          9.45
+          9.37
         ]
       ]
     },
@@ -1229,30 +1229,31 @@
       "productId": 704847,
       "qty": 1,
       "paid": null,
-      "value": 3.89,
+      "value": 3.62,
       "modelled": true,
       "phase": "hype-fade",
-      "price": 3.89,
-      "chg30": -0.2519230769230769,
-      "chg90": -0.5753275109170305,
+      "price": 3.62,
+      "chg30": -0.3038461538461539,
+      "chg90": -0.5862857142857143,
       "chg180": null,
       "signal": "HOLD",
       "reasons": [
-        "Down ~25% over the last month — oversold moves partially bounce.",
+        "Down ~30% over the last month — oversold moves partially bounce.",
         "No strong edge either way at current price.",
-        "Price confidence is low (US and EU prices disagree) — the projection range is widened to match."
+        "Price confidence is low (wide listing spread; US and EU prices disagree) — the projection range is widened to match."
       ],
       "rationale": "No strong edge either way at current price.",
-      "mom": -0.2519230769230769,
+      "mom": -0.3038461538461539,
       "momSource": "history",
       "supplyEvent": null,
-      "confidence": 0.55,
+      "confidence": 0.35,
       "confidenceFlags": [
+        "wide listing spread",
         "US and EU prices disagree"
       ],
       "proj": [
-        2.58,
-        4.47
+        2.22,
+        4.45
       ],
       "history": [
         [
@@ -1629,7 +1630,7 @@
         ],
         [
           "2026-12-16",
-          3.89
+          3.62
         ]
       ]
     },
@@ -1647,7 +1648,7 @@
       "phase": "hype-fade",
       "price": 3.52,
       "chg30": 0.06666666666666674,
-      "chg90": -0.32567049808429116,
+      "chg90": -0.33584905660377357,
       "chg180": null,
       "signal": "HOLD",
       "reasons": [
@@ -2054,26 +2055,27 @@
       "productId": 704858,
       "qty": 1,
       "paid": null,
-      "value": 6.11,
+      "value": 5.64,
       "modelled": true,
       "phase": "hype-fade",
-      "price": 6.11,
-      "chg30": -0.1607142857142857,
-      "chg90": -0.3111612175873731,
+      "price": 5.64,
+      "chg30": -0.22527472527472533,
+      "chg90": -0.31966224366706875,
       "chg180": null,
       "signal": "AVOID",
       "reasons": [
+        "Down ~23% over the last month — oversold moves partially bounce.",
         "Standard hits from in-print sets keep bleeding as packs get opened."
       ],
       "rationale": "Standard hits from in-print sets keep bleeding as packs get opened.",
-      "mom": -0.1607142857142857,
+      "mom": -0.22527472527472533,
       "momSource": "history",
       "supplyEvent": null,
       "confidence": 0.73,
       "confidenceFlags": [],
       "proj": [
-        3.43,
-        5.25
+        3.47,
+        5.3
       ],
       "history": [
         [
@@ -2450,7 +2452,7 @@
         ],
         [
           "2026-12-16",
-          6.11
+          5.64
         ]
       ]
     },
@@ -2463,29 +2465,27 @@
       "productId": 624677,
       "qty": 1,
       "paid": null,
-      "value": 13.08,
+      "value": 14.85,
       "modelled": true,
       "phase": "supply-trough",
-      "price": 13.08,
-      "chg30": 0.1354166666666667,
-      "chg90": -0.1227364185110664,
+      "price": 14.85,
+      "chg30": 0.2890625,
+      "chg90": 0.004736129905277421,
       "chg180": null,
-      "signal": "HOLD",
+      "signal": "SELL",
       "reasons": [
-        "No strong edge either way at current price.",
-        "Price confidence is low (US and EU prices disagree) — the projection range is widened to match."
+        "Up ~29% over the last month — spikes like this usually give back a chunk.",
+        "Sell into hype. Big monthly spikes on singles rarely hold — take the exit the market is offering."
       ],
-      "rationale": "No strong edge either way at current price.",
-      "mom": 0.1354166666666667,
+      "rationale": "Sell into hype. Big monthly spikes on singles rarely hold — take the exit the market is offering.",
+      "mom": 0.2890625,
       "momSource": "history",
       "supplyEvent": null,
-      "confidence": 0.7,
-      "confidenceFlags": [
-        "US and EU prices disagree"
-      ],
+      "confidence": 0.73,
+      "confidenceFlags": [],
       "proj": [
-        10.73,
-        16.74
+        10.63,
+        16.26
       ],
       "history": [
         [
@@ -2862,7 +2862,7 @@
         ],
         [
           "2026-12-16",
-          13.08
+          14.85
         ]
       ]
     },
