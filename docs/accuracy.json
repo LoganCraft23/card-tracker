@@ -1,29 +1,29 @@
 {
-  "generated": "2026-12-27T18:26:14.453Z",
-  "predictionsLogged": 20166,
-  "daysCollected": 149,
+  "generated": "2026-12-28T23:17:26.418Z",
+  "predictionsLogged": 20329,
+  "daysCollected": 150,
   "horizons": {
     "30": {
-      "samples": 15075,
-      "modelMAPE": 9.47,
-      "naiveMAPE": 8.84,
-      "bandHitRate": 8.7,
-      "directionAccuracy": 27.5,
-      "fittedSamples": 14489,
-      "fittedMAPE": 9.02,
-      "handMAPEOnSameCards": 9.32,
+      "samples": 15207,
+      "modelMAPE": 9.42,
+      "naiveMAPE": 8.81,
+      "bandHitRate": 8.8,
+      "directionAccuracy": 27.8,
+      "fittedSamples": 14621,
+      "fittedMAPE": 8.99,
+      "handMAPEOnSameCards": 9.27,
       "beatsNaive": false,
       "fittedBeatsHand": true
     },
     "90": {
-      "samples": 8666,
-      "modelMAPE": 23.27,
-      "naiveMAPE": 20.23,
+      "samples": 8814,
+      "modelMAPE": 23.17,
+      "naiveMAPE": 20.14,
       "bandHitRate": 5,
-      "directionAccuracy": 18.1,
-      "fittedSamples": 8174,
-      "fittedMAPE": 16.71,
-      "handMAPEOnSameCards": 23.19,
+      "directionAccuracy": 18,
+      "fittedSamples": 8322,
+      "fittedMAPE": 16.83,
+      "handMAPEOnSameCards": 23.09,
       "beatsNaive": false,
       "fittedBeatsHand": true
     },
@@ -42,20 +42,20 @@
   },
   "bySignal": {
     "BUY": {
-      "n": 2977,
-      "avgReturn90d": -19.38
+      "n": 3030,
+      "avgReturn90d": -19.26
     },
     "HOLD": {
-      "n": 5032,
-      "avgReturn90d": -17.06
+      "n": 5116,
+      "avgReturn90d": -16.97
     },
     "SELL": {
       "n": 75,
       "avgReturn90d": -23.5
     },
     "AVOID": {
-      "n": 582,
-      "avgReturn90d": -34.8
+      "n": 593,
+      "avgReturn90d": -34.66
     }
   }
 }
